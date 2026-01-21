@@ -1,0 +1,433 @@
+{
+  "lastUpdated": "2026-01-20",
+  "source": "TERNA Piano di Sviluppo 2025-2034",
+  "sourceUrl": "https://download.terna.it/terna/Piano_Sviluppo_2024_8dc134eb1fd68b6.pdf",
+  "substations": [
+    {
+      "name": "Enna",
+      "lat": 37.5667,
+      "lng": 14.2833,
+      "voltage": "380kV",
+      "has36kV": true,
+      "status": "authorized",
+      "expectedCompletion": "2027",
+      "project": "Sicily Grid Reinforcement",
+      "notes": "New 380kV substation for grid reinforcement and FER/BESS connections"
+    },
+    {
+      "name": "Partinico",
+      "lat": 38.045,
+      "lng": 13.1183,
+      "voltage": "380kV",
+      "has36kV": true,
+      "status": "authorized",
+      "expectedCompletion": "2027",
+      "project": "Sicily Grid Reinforcement",
+      "notes": "New 380kV substation for western Sicily grid reinforcement"
+    },
+    {
+      "name": "Buseto 2",
+      "lat": 38.0167,
+      "lng": 12.7167,
+      "voltage": "150kV",
+      "has36kV": true,
+      "status": "planned",
+      "expectedCompletion": "2026",
+      "project": "Sicily 36kV Connection Hub",
+      "notes": "3x TR 150/36kV transformers for renewable connections"
+    },
+    {
+      "name": "Rumianca-Villasor",
+      "lat": 39.4,
+      "lng": 8.9333,
+      "voltage": "380kV",
+      "has36kV": true,
+      "status": "permitting",
+      "expectedCompletion": "2028",
+      "project": "Sardinia Grid Reinforcement",
+      "notes": "380/150/36kV station for 75+ MW FER/BESS connections"
+    },
+    {
+      "name": "Avellino Nord",
+      "lat": 41.0167,
+      "lng": 14.8,
+      "voltage": "380kV",
+      "has36kV": false,
+      "status": "planned",
+      "expectedCompletion": "2029",
+      "project": "Montecorvino-Benevento Line",
+      "notes": "New switching station for Montecorvino-Benevento 380kV line"
+    },
+    {
+      "name": "Fano Converter Station",
+      "lat": 43.8333,
+      "lng": 13.0167,
+      "voltage": "380kV",
+      "has36kV": false,
+      "status": "planned",
+      "expectedCompletion": "2030",
+      "project": "Hypergrid / Dorsale Adriatica",
+      "notes": "AC/DC conversion station for Hypergrid backbone"
+    },
+    {
+      "name": "Foggia Converter Station",
+      "lat": 41.4583,
+      "lng": 15.55,
+      "voltage": "380kV",
+      "has36kV": false,
+      "status": "planned",
+      "expectedCompletion": "2030",
+      "project": "Hypergrid / Dorsale Adriatica",
+      "notes": "AC/DC conversion station for Hypergrid backbone - southern terminus"
+    },
+    {
+      "name": "Villanova Converter Station",
+      "lat": 42.4333,
+      "lng": 14.15,
+      "voltage": "380kV",
+      "has36kV": false,
+      "status": "planned",
+      "expectedCompletion": "2029",
+      "project": "Adriatic Link / Dorsale Adriatica",
+      "notes": "AC/DC conversion station - junction for Adriatic Link and Dorsale"
+    },
+    {
+      "name": "Cepagatti Converter Station",
+      "lat": 42.3667,
+      "lng": 14.05,
+      "voltage": "380kV",
+      "has36kV": false,
+      "status": "construction",
+      "expectedCompletion": "2029",
+      "project": "Adriatic Link",
+      "notes": "Western terminus of Adriatic Link HVDC cable (Abruzzo)"
+    },
+    {
+      "name": "Termoli Codugno",
+      "lat": 42.0167,
+      "lng": 15.0,
+      "voltage": "380kV",
+      "has36kV": true,
+      "status": "planned",
+      "expectedCompletion": "2028",
+      "project": "Molise Grid Expansion",
+      "notes": "380/150/36kV station for renewable integration"
+    },
+    {
+      "name": "Santa Barbara (Arezzo)",
+      "lat": 43.3833,
+      "lng": 11.6833,
+      "voltage": "220kV",
+      "has36kV": false,
+      "status": "planned",
+      "expectedCompletion": "2028",
+      "project": "Central Link",
+      "notes": "Terminus of Villavalle-Santa Barbara 220kV reconstruction"
+    },
+    {
+      "name": "Battipaglia Converter",
+      "lat": 40.6167,
+      "lng": 14.9833,
+      "voltage": "500kV",
+      "has36kV": false,
+      "status": "construction",
+      "expectedCompletion": "2028",
+      "project": "Tyrrhenian Link",
+      "notes": "Mainland converter station for Tyrrhenian Link HVDC - Campania"
+    }
+  ],
+  "transmissionLines": [
+    {
+      "name": "Tyrrhenian Link - East Section",
+      "type": "HVDC",
+      "voltage": "500kV",
+      "capacity": "1000 MW",
+      "length": "480 km submarine",
+      "status": "construction",
+      "expectedCompletion": "2028",
+      "project": "Tyrrhenian Link",
+      "investment": "3.7 billion EUR",
+      "notes": "Submarine HVDC cable connecting Sicily to Campania mainland",
+      "coordinates": [
+        [
+          38.15,
+          15.65
+        ],
+        [
+          38.5,
+          15.2
+        ],
+        [
+          39.0,
+          15.0
+        ],
+        [
+          39.5,
+          14.8
+        ],
+        [
+          40.0,
+          14.6
+        ],
+        [
+          40.6167,
+          14.9833
+        ]
+      ]
+    },
+    {
+      "name": "Tyrrhenian Link - West Section",
+      "type": "HVDC",
+      "voltage": "500kV",
+      "capacity": "1000 MW",
+      "length": "370 km submarine",
+      "status": "construction",
+      "expectedCompletion": "2028",
+      "project": "Tyrrhenian Link",
+      "investment": "included in total",
+      "notes": "Submarine HVDC cable connecting Sardinia to Sicily",
+      "coordinates": [
+        [
+          38.95,
+          8.6
+        ],
+        [
+          38.8,
+          9.5
+        ],
+        [
+          38.5,
+          11.0
+        ],
+        [
+          38.1,
+          13.0
+        ],
+        [
+          38.15,
+          15.65
+        ]
+      ]
+    },
+    {
+      "name": "Adriatic Link",
+      "type": "HVDC",
+      "voltage": "320kV",
+      "capacity": "1000 MW",
+      "length": "250 km (210 km submarine)",
+      "status": "construction",
+      "expectedCompletion": "2029",
+      "project": "Adriatic Link",
+      "investment": "1.1 billion EUR",
+      "notes": "HVDC submarine cable connecting Abruzzo to Marche",
+      "coordinates": [
+        [
+          42.3667,
+          14.05
+        ],
+        [
+          42.5,
+          14.2
+        ],
+        [
+          42.8,
+          14.0
+        ],
+        [
+          43.2,
+          13.8
+        ],
+        [
+          43.5,
+          13.6
+        ],
+        [
+          43.8333,
+          13.7833
+        ]
+      ]
+    },
+    {
+      "name": "Dorsale Adriatica - South Section",
+      "type": "HVDC",
+      "voltage": "525kV",
+      "capacity": "2000 MW",
+      "length": "200 km",
+      "status": "planned",
+      "expectedCompletion": "2032",
+      "project": "Hypergrid",
+      "investment": "2.2 billion EUR",
+      "notes": "HVDC backbone from Foggia to Villanova",
+      "coordinates": [
+        [
+          41.4583,
+          15.55
+        ],
+        [
+          41.7,
+          15.2
+        ],
+        [
+          42.0,
+          14.8
+        ],
+        [
+          42.2,
+          14.4
+        ],
+        [
+          42.4333,
+          14.15
+        ]
+      ]
+    },
+    {
+      "name": "Dorsale Adriatica - North Section",
+      "type": "HVDC",
+      "voltage": "525kV",
+      "capacity": "1000 MW",
+      "length": "150 km",
+      "status": "planned",
+      "expectedCompletion": "2032",
+      "project": "Hypergrid",
+      "investment": "included in total",
+      "notes": "HVDC backbone from Villanova to Fano",
+      "coordinates": [
+        [
+          42.4333,
+          14.15
+        ],
+        [
+          42.7,
+          13.9
+        ],
+        [
+          43.0,
+          13.7
+        ],
+        [
+          43.3,
+          13.4
+        ],
+        [
+          43.6,
+          13.2
+        ],
+        [
+          43.8333,
+          13.0167
+        ]
+      ]
+    },
+    {
+      "name": "Montecorvino-Benevento 380kV",
+      "type": "AC",
+      "voltage": "380kV",
+      "capacity": "2000 MVA",
+      "length": "80 km",
+      "status": "planned",
+      "expectedCompletion": "2029",
+      "project": "Campania Grid Reinforcement",
+      "investment": "350 million EUR",
+      "notes": "New 380kV line via Avellino Nord station",
+      "coordinates": [
+        [
+          40.5833,
+          14.9
+        ],
+        [
+          40.75,
+          14.85
+        ],
+        [
+          40.85,
+          14.8
+        ],
+        [
+          41.0167,
+          14.8
+        ],
+        [
+          41.1333,
+          14.7833
+        ]
+      ]
+    },
+    {
+      "name": "Villavalle-Santa Barbara 220kV",
+      "type": "AC",
+      "voltage": "220kV",
+      "capacity": "800 MVA",
+      "length": "95 km",
+      "status": "planned",
+      "expectedCompletion": "2028",
+      "project": "Central Link",
+      "investment": "220 million EUR",
+      "notes": "220kV line reconstruction between Umbria and Tuscany",
+      "coordinates": [
+        [
+          42.5667,
+          12.6333
+        ],
+        [
+          42.7,
+          12.4
+        ],
+        [
+          42.85,
+          12.2
+        ],
+        [
+          43.0,
+          12.0
+        ],
+        [
+          43.2,
+          11.85
+        ],
+        [
+          43.3833,
+          11.6833
+        ]
+      ]
+    },
+    {
+      "name": "Chiaramonte Gulfi-Ciminna 380kV",
+      "type": "AC",
+      "voltage": "380kV",
+      "capacity": "2000 MVA",
+      "length": "150 km",
+      "status": "planned",
+      "expectedCompletion": "2028",
+      "project": "Sicily Backbone Reinforcement",
+      "investment": "400 million EUR",
+      "notes": "New 380kV line across central Sicily",
+      "coordinates": [
+        [
+          37.0333,
+          14.7
+        ],
+        [
+          37.2,
+          14.4
+        ],
+        [
+          37.4,
+          14.1
+        ],
+        [
+          37.5667,
+          13.8
+        ],
+        [
+          37.7,
+          13.5
+        ],
+        [
+          37.85,
+          13.3333
+        ]
+      ]
+    }
+  ]
+}

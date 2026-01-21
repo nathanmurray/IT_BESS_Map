@@ -1,0 +1,499 @@
+{
+  "lastUpdated": "2026-01-21",
+  "description": "Italian Capacity Market (CM) contract winners for BESS projects. Only includes verified contracts with documented press releases or official sources.",
+  "sources": [
+    "https://www.ess-news.com/2024/08/01/ep-produzione-secures-170-mw-battery-storage-in-italian-capacity-market-auction/",
+    "https://download.terna.it/terna/Rendiconto-Esiti-Asta-Madre_2027_8dd97982c75d724.pdf",
+    "https://download.terna.it/terna/Rendiconto_Esiti_Asta_Madre_2026_8dd4c48aa98baa4.pdf",
+    "https://aersoleir.com/aer-soleir-250-mw-battery-storage-project-wins-in-italys-2025-capacity-market-auction/",
+    "https://download.terna.it/terna/Rendiconto%20EsitiAsta%202023_8d78adbacbbe508.pdf",
+    "https://www.energy-storage.news/italy-bess-wins-nearly-600mw-of-contracts-in-2027-capacity-market/",
+    "https://download.terna.it/terna/Rendiconto_Esiti_Asta_Madre_2025_8dcf4ef84018b81.pdf",
+    "https://timera-energy.com/blog/italian-capacity-market-auction-results-for-2026/",
+    "https://download.terna.it/terna/Mercato_Capacit%C3%A0_Rendiconto_esiti_Asta_madre_2024_8da140f8874afcd.pdf"
+  ],
+  "notes": [
+    "TERNA publishes only aggregate CM auction results - individual project winners require verified press releases",
+    "MASE environmental approval is NOT the same as a CM contract win",
+    "CM contracts are typically 1-year (existing) or 15-year (new capacity)",
+    "2025 delivery auction: ~233 MW new capacity, price €67.5k/MW/year",
+    "2026 delivery auction: ~89 MW BESS, price €56.2k/MW/year",
+    "2027 delivery auction: ~564 MW BESS (95% of new capacity), price €47k/MW/year",
+    "2028 delivery auction: Expected late 2025 - monitor for results"
+  ],
+  "discoveryGuidance": {
+    "primarySources": [
+      "ESS-News Italy tag (ess-news.com/tags/italy)",
+      "Energy Storage News Italy (energy-storage.news/regions/europe/italy)",
+      "Developer press releases and investor relations pages",
+      "Timera Energy blog (CM auction analysis)"
+    ],
+    "searchKeywords": [
+      "capacity market Italy battery BESS",
+      "mercato capacità accumulo",
+      "CM contract Italy storage",
+      "Italy BESS auction winner"
+    ],
+    "developersToMonitor": [
+      "EP Produzione / EPH / EP New Energies",
+      "Aer Soléir / Altea Green Power",
+      "Enel / Enel X / Enel Green Power",
+      "Zelestra",
+      "Greenvolt / V-Ridium",
+      "MYT Energy / Mytilineos / Metlen",
+      "EDPR",
+      "RWE Renewables Italia",
+      "Statkraft"
+    ]
+  },
+  "auctionSummary": {
+    "2025_delivery": {
+      "auctionDate": "2024-07",
+      "deliveryYear": 2025,
+      "clearingPrice": 67500,
+      "newCapacityMW": 233,
+      "bessSharePct": 73,
+      "note": "EP Produzione major winner with 170 MW"
+    },
+    "2026_delivery": {
+      "auctionDate": "2024-12",
+      "deliveryYear": 2026,
+      "clearingPrice": 56200,
+      "newCapacityMW": 89,
+      "bessSharePct": 95,
+      "note": "Almost entirely BESS new capacity"
+    },
+    "2027_delivery": {
+      "auctionDate": "2025-02",
+      "deliveryYear": 2027,
+      "clearingPrice": 47000,
+      "newCapacityMW": 564,
+      "bessSharePct": 95,
+      "note": "Largest BESS share - Rondissone 250 MW confirmed, ~300 MW other winners TBC"
+    },
+    "2028_delivery": {
+      "auctionDate": "2025-12",
+      "deliveryYear": 2028,
+      "clearingPrice": null,
+      "newCapacityMW": null,
+      "bessSharePct": null,
+      "note": "Auction expected late 2025"
+    },
+    "2024_delivery": {
+      "auctionDate": "2022",
+      "deliveryYear": 2024,
+      "clearingPrice": 75000,
+      "bessCapacityMW": 22.0,
+      "bessContracts": 2,
+      "note": "OCR extracted from TERNA PDF"
+    }
+  },
+  "contracts": [
+    {
+      "projectName": "Rondissone BESS",
+      "matchPatterns": [
+        "rondissone",
+        "rondisonne",
+        "aer soleir",
+        "aer soléir",
+        "altea green"
+      ],
+      "cmCapacityMW": 250,
+      "cmContractPrice": 47000,
+      "cmDeliveryYear": 2027,
+      "cmContractDuration": 15,
+      "cmAuctionDate": "2025-02",
+      "zone": "Nord",
+      "source": "https://aersoleir.com/aer-soleir-250-mw-battery-storage-project-wins-in-italys-2025-capacity-market-auction/",
+      "notes": "Aer Soléir project in Piedmont (Nord zone). Largest BESS under construction in Italy. 250 MW / 1 GWh (4h duration). Financial close achieved with €180M investment. Also has 7-year toll with EGO Energy (Shell)."
+    },
+    {
+      "projectName": "EP Fiume Santo BESS",
+      "matchPatterns": [
+        "fiume santo",
+        "ep produzione fiume",
+        "ep bess fiume",
+        "fiumesanto"
+      ],
+      "cmCapacityMW": 85,
+      "cmContractPrice": 67500,
+      "cmDeliveryYear": 2025,
+      "cmContractDuration": 15,
+      "cmAuctionDate": "2024-07",
+      "zone": "Sardegna",
+      "source": "https://www.ess-news.com/2024/08/01/ep-produzione-secures-170-mw-battery-storage-in-italian-capacity-market-auction/",
+      "notes": "EP Produzione (EPH subsidiary) project in Sardinia. 85 MW / 2h duration. Located at former coal-fired power plant being converted to renewable hub."
+    },
+    {
+      "projectName": "EP Ferrara BESS",
+      "matchPatterns": [
+        "ferrara",
+        "ep produzione ferrara",
+        "centro energia ferrara",
+        "ep ferrara"
+      ],
+      "cmCapacityMW": 85,
+      "cmContractPrice": 67500,
+      "cmDeliveryYear": 2025,
+      "cmContractDuration": 15,
+      "cmAuctionDate": "2024-07",
+      "zone": "Nord",
+      "source": "https://www.ess-news.com/2024/08/01/ep-produzione-secures-170-mw-battery-storage-in-italian-capacity-market-auction/",
+      "notes": "EP Produzione project at Ferrara Energy Center, Emilia-Romagna (Nord zone). 85 MW / 2h duration. Industrial area reuse project."
+    },
+    {
+      "projectName": "Central EP Tavazzano Montanaso",
+      "matchPatterns": [
+        "tavazzano",
+        "montanaso",
+        "central ep tavazzano",
+        "ep tavazzano"
+      ],
+      "cmCapacityMW": 31,
+      "cmContractPrice": 56200,
+      "cmDeliveryYear": 2026,
+      "cmContractDuration": 1,
+      "cmAuctionDate": "2024-12",
+      "zone": "Nord",
+      "source": "https://timera-energy.com/blog/italian-capacity-market-auction-results-for-2026/",
+      "notes": "EP Produzione project in Nord zone (Lombardia). 31 MW / 62 MWh (2h duration). Located at existing thermal power plant."
+    },
+    {
+      "projectName": "EP BESS Fiume Santo 2",
+      "matchPatterns": [
+        "fiume santo 2",
+        "ep bess fiume santo 2",
+        "fiumesanto 2"
+      ],
+      "cmCapacityMW": 44,
+      "cmContractPrice": 56200,
+      "cmDeliveryYear": 2026,
+      "cmContractDuration": 1,
+      "cmAuctionDate": "2024-12",
+      "zone": "Sardegna",
+      "source": "https://timera-energy.com/blog/italian-capacity-market-auction-results-for-2026/",
+      "notes": "EP Produzione project in Sardinia zone. 44 MW / 88 MWh (2h duration). Second phase at Fiume Santo site."
+    },
+    {
+      "projectName": "MYT Apulia Storage 3",
+      "matchPatterns": [
+        "myt apulia",
+        "apulia storage 3",
+        "apulia storage 1",
+        "mytilineos apulia",
+        "metlen apulia",
+        "san severo"
+      ],
+      "cmCapacityMW": 14,
+      "cmContractPrice": 56200,
+      "cmDeliveryYear": 2026,
+      "cmContractDuration": 1,
+      "cmAuctionDate": "2024-12",
+      "zone": "Sud",
+      "source": "https://timera-energy.com/blog/italian-capacity-market-auction-results-for-2026/",
+      "denominazione": "San Severo Storage",
+      "notes": "Mytilineos (now Metlen) project in Sud zone (Puglia). 14 MW / 42 MWh (3h duration). TERNA denominazione: San Severo Storage."
+    },
+    {
+      "projectName": "ACL SPV BESS",
+      "matchPatterns": [
+        "acl spv",
+        "aclspv",
+        "acl"
+      ],
+      "cmCapacityMW": 73.0,
+      "cmContractPrice": 47000,
+      "cmDeliveryYear": 2027,
+      "cmContractDuration": 15,
+      "cmAuctionDate": "2025-12",
+      "zone": "UNKNOWN",
+      "source": "https://download.terna.it/terna/Rendiconto-Esiti-Asta-Madre_2027_8dd97982c75d724.pdf",
+      "sourceConfidence": "ocr_extracted",
+      "extractedFrom": "terna_cm_pdf",
+      "unitName": "ACL SPV"
+    },
+    {
+      "projectName": "Italian Smart Storage",
+      "matchPatterns": [
+        "italian",
+        "italian smart storage",
+        "italiansmartstorage",
+        "italian smart"
+      ],
+      "cmCapacityMW": 32.0,
+      "cmContractPrice": 47000,
+      "cmDeliveryYear": 2027,
+      "cmContractDuration": 15,
+      "cmAuctionDate": "2025-12",
+      "zone": "UNKNOWN",
+      "source": "https://download.terna.it/terna/Rendiconto-Esiti-Asta-Madre_2027_8dd97982c75d724.pdf",
+      "sourceConfidence": "ocr_extracted",
+      "extractedFrom": "terna_cm_pdf",
+      "unitName": "Italian Smart Storage"
+    },
+    {
+      "projectName": "ATLAS STORAGE 1",
+      "matchPatterns": [
+        "atlasstorage1",
+        "atlas storage 1",
+        "atlas storage",
+        "atlas"
+      ],
+      "cmCapacityMW": 17.0,
+      "cmContractPrice": 47000,
+      "cmDeliveryYear": 2027,
+      "cmContractDuration": 15,
+      "cmAuctionDate": "2025-12",
+      "zone": "UNKNOWN",
+      "source": "https://download.terna.it/terna/Rendiconto-Esiti-Asta-Madre_2027_8dd97982c75d724.pdf",
+      "sourceConfidence": "ocr_extracted",
+      "extractedFrom": "terna_cm_pdf",
+      "unitName": "ATLAS STORAGE 1"
+    },
+    {
+      "projectName": "Italian Smart Storage SRL i",
+      "matchPatterns": [
+        "italian",
+        "italian smart",
+        "italian smart storage srl i",
+        "italiansmartstoragesrli"
+      ],
+      "cmCapacityMW": 13.0,
+      "cmContractPrice": 47000,
+      "cmDeliveryYear": 2027,
+      "cmContractDuration": 15,
+      "cmAuctionDate": "2025-12",
+      "zone": "UNKNOWN",
+      "source": "https://download.terna.it/terna/Rendiconto-Esiti-Asta-Madre_2027_8dd97982c75d724.pdf",
+      "sourceConfidence": "ocr_extracted",
+      "extractedFrom": "terna_cm_pdf",
+      "unitName": "Italian Smart Storage SRL i"
+    },
+    {
+      "projectName": "Italian Smart Storage",
+      "matchPatterns": [
+        "italian",
+        "italian smart storage",
+        "italiansmartstorage",
+        "italian smart"
+      ],
+      "cmCapacityMW": 7.0,
+      "cmContractPrice": 47000,
+      "cmDeliveryYear": 2027,
+      "cmContractDuration": 15,
+      "cmAuctionDate": "2025-12",
+      "zone": "UNKNOWN",
+      "source": "https://download.terna.it/terna/Rendiconto-Esiti-Asta-Madre_2027_8dd97982c75d724.pdf",
+      "sourceConfidence": "ocr_extracted",
+      "extractedFrom": "terna_cm_pdf",
+      "unitName": "Italian Smart Storage"
+    },
+    {
+      "projectName": "TRAPANI BESS",
+      "matchPatterns": [
+        "trapani bess",
+        "trapanibess",
+        "trapani"
+      ],
+      "cmCapacityMW": 44.0,
+      "cmContractPrice": 56200,
+      "cmDeliveryYear": 2026,
+      "cmContractDuration": 15,
+      "cmAuctionDate": "2024-12",
+      "zone": "Sicilia",
+      "source": "https://download.terna.it/terna/Rendiconto_Esiti_Asta_Madre_2026_8dd4c48aa98baa4.pdf",
+      "sourceConfidence": "ocr_extracted",
+      "extractedFrom": "terna_cm_pdf",
+      "unitName": "TRAPANI BESS",
+      "durationHours": 4.0
+    },
+    {
+      "projectName": "VERDE BESS",
+      "matchPatterns": [
+        "verde"
+      ],
+      "cmCapacityMW": 7.0,
+      "cmContractPrice": 56200,
+      "cmDeliveryYear": 2026,
+      "cmContractDuration": 15,
+      "cmAuctionDate": "2024-12",
+      "zone": "Nord",
+      "source": "https://download.terna.it/terna/Rendiconto_Esiti_Asta_Madre_2026_8dd4c48aa98baa4.pdf",
+      "sourceConfidence": "ocr_extracted",
+      "extractedFrom": "terna_cm_pdf",
+      "unitName": "VERDE",
+      "durationHours": 4.0
+    },
+    {
+      "projectName": "LA VIOLA BESS",
+      "matchPatterns": [
+        "la viola",
+        "la",
+        "laviolabess",
+        "la viola bess"
+      ],
+      "cmCapacityMW": 6.0,
+      "cmContractPrice": 56200,
+      "cmDeliveryYear": 2026,
+      "cmContractDuration": 15,
+      "cmAuctionDate": "2024-12",
+      "zone": "Centro-Sud",
+      "source": "https://download.terna.it/terna/Rendiconto_Esiti_Asta_Madre_2026_8dd4c48aa98baa4.pdf",
+      "sourceConfidence": "ocr_extracted",
+      "extractedFrom": "terna_cm_pdf",
+      "unitName": "LA VIOLA BESS",
+      "durationHours": 2.2
+    },
+    {
+      "projectName": "RESOL BESS",
+      "matchPatterns": [
+        "resol"
+      ],
+      "cmCapacityMW": 5.0,
+      "cmContractPrice": 56200,
+      "cmDeliveryYear": 2026,
+      "cmContractDuration": 15,
+      "cmAuctionDate": "2024-12",
+      "zone": "Nord",
+      "source": "https://download.terna.it/terna/Rendiconto_Esiti_Asta_Madre_2026_8dd4c48aa98baa4.pdf",
+      "sourceConfidence": "ocr_extracted",
+      "extractedFrom": "terna_cm_pdf",
+      "unitName": "RESOL",
+      "durationHours": 4.0
+    },
+    {
+      "projectName": "SORGENIA SPA NORD LODI BESS",
+      "matchPatterns": [
+        "sorgenia spa",
+        "sorgenia",
+        "sorgenia spa nord lodi bess",
+        "sorgeniaspanordlodibess"
+      ],
+      "cmCapacityMW": 4.0,
+      "cmContractPrice": 56200,
+      "cmDeliveryYear": 2026,
+      "cmContractDuration": 15,
+      "cmAuctionDate": "2024-12",
+      "zone": "Nord",
+      "source": "https://download.terna.it/terna/Rendiconto_Esiti_Asta_Madre_2026_8dd4c48aa98baa4.pdf",
+      "sourceConfidence": "ocr_extracted",
+      "extractedFrom": "terna_cm_pdf",
+      "unitName": "SORGENIA SPA NORD LODI BESS",
+      "durationHours": 4.0
+    },
+    {
+      "projectName": "SORGENIA SUD TERMOLI BESS",
+      "matchPatterns": [
+        "sorgenia",
+        "sorgenia sud termoli bess",
+        "sorgeniasudtermolibess",
+        "sorgenia sud"
+      ],
+      "cmCapacityMW": 4.0,
+      "cmContractPrice": 56200,
+      "cmDeliveryYear": 2026,
+      "cmContractDuration": 15,
+      "cmAuctionDate": "2024-12",
+      "zone": "Sud",
+      "source": "https://download.terna.it/terna/Rendiconto_Esiti_Asta_Madre_2026_8dd4c48aa98baa4.pdf",
+      "sourceConfidence": "ocr_extracted",
+      "extractedFrom": "terna_cm_pdf",
+      "unitName": "SORGENIA SUD TERMOLI BESS",
+      "durationHours": 1.0
+    },
+    {
+      "projectName": "oi BESS",
+      "matchPatterns": [
+        "oi"
+      ],
+      "cmCapacityMW": 31.0,
+      "cmContractPrice": 67500,
+      "cmDeliveryYear": 2025,
+      "cmContractDuration": 15,
+      "cmAuctionDate": "2023-07",
+      "zone": "Nord",
+      "source": "https://download.terna.it/terna/Rendiconto_Esiti_Asta_Madre_2025_8dcf4ef84018b81.pdf",
+      "sourceConfidence": "ocr_extracted",
+      "extractedFrom": "terna_cm_pdf",
+      "unitName": "oi"
+    },
+    {
+      "projectName": "Unknown BESS",
+      "matchPatterns": [
+        "unknown bess",
+        "unknownbess",
+        "unknown"
+      ],
+      "cmCapacityMW": 31.0,
+      "cmContractPrice": 67500,
+      "cmDeliveryYear": 2025,
+      "cmContractDuration": 15,
+      "cmAuctionDate": "2023-07",
+      "zone": "Nord",
+      "source": "https://download.terna.it/terna/Rendiconto_Esiti_Asta_Madre_2025_8dcf4ef84018b81.pdf",
+      "sourceConfidence": "ocr_extracted",
+      "extractedFrom": "terna_cm_pdf",
+      "unitName": "Unknown BESS"
+    },
+    {
+      "projectName": "STORAGE SYSTEMS S.R.L.S.",
+      "matchPatterns": [
+        "storage",
+        "storagesystemss.r.l.s.",
+        "storage systems s.r.l.s.",
+        "storage systems"
+      ],
+      "cmCapacityMW": 11.0,
+      "cmContractPrice": 75000,
+      "cmDeliveryYear": 2024,
+      "cmContractDuration": 15,
+      "cmAuctionDate": "2022-07",
+      "zone": "Nord",
+      "source": "https://download.terna.it/terna/Mercato_Capacit%C3%A0_Rendiconto_esiti_Asta_madre_2024_8da140f8874afcd.pdf",
+      "sourceConfidence": "ocr_extracted",
+      "extractedFrom": "terna_cm_pdf",
+      "unitName": "STORAGE SYSTEMS S.R.L.S."
+    },
+    {
+      "projectName": "AXPO STORAGE IT1",
+      "matchPatterns": [
+        "axpostorageit1",
+        "axpo storage it1",
+        "axpo storage",
+        "axpo"
+      ],
+      "cmCapacityMW": 11.0,
+      "cmContractPrice": 75000,
+      "cmDeliveryYear": 2024,
+      "cmContractDuration": 15,
+      "cmAuctionDate": "2022-07",
+      "zone": "Nord",
+      "source": "https://download.terna.it/terna/Mercato_Capacit%C3%A0_Rendiconto_esiti_Asta_madre_2024_8da140f8874afcd.pdf",
+      "sourceConfidence": "ocr_extracted",
+      "extractedFrom": "terna_cm_pdf",
+      "unitName": "AXPO STORAGE IT1"
+    }
+  ],
+  "potentialUnconfirmed": [
+    {
+      "description": "2027 auction had ~564 MW BESS new capacity, but only 250 MW (Rondissone) is confirmed via press release",
+      "gapMW": 314,
+      "likelyDevelopers": [
+        "Enel",
+        "EDPR",
+        "Greenvolt",
+        "Statkraft",
+        "RWE"
+      ],
+      "note": "Monitor ESS-News and developer announcements for remaining 2027 winners"
+    },
+    {
+      "description": "Large MASE-approved projects likely participated in CM auctions",
+      "candidates": [
+        "Melfi BESS 2 (280 MW) - approved 2025-08, likely bid in 2027 or 2028 auction",
+        "Ostiglia BESS (249 MW) - approved 2024, likely bid in 2026 or 2027 auction",
+        "Maddaloni BESS (200 MW) - approved 2023, likely bid in earlier auctions"
+      ]
+    }
+  ]
+}

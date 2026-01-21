@@ -1,0 +1,304 @@
+{
+  "lastUpdated": "2026-01-21",
+  "description": "Italian MACSE auction winners from official TERNA results PDF (OCR extracted)",
+  "sources": [
+    "https://download.terna.it/terna/Rendiconto_EsitiMacse2028_aggiornati_8de05c1e38635fd.pdf"
+  ],
+  "notes": [
+    "MACSE is TERNA's long-term storage capacity mechanism",
+    "First auction (2025): 14 contracts, ~10 GWh awarded",
+    "Contract duration: 15 years",
+    "Data extracted via OCR from official TERNA PDF"
+  ],
+  "auctionSummary": {
+    "2028_delivery": {
+      "auctionDate": "2025-09-30",
+      "deliveryPeriod": "2028-2043",
+      "totalEnergyMWh": 9968,
+      "totalCapacityMW": 1499.8,
+      "contractCount": 14
+    }
+  },
+  "regionalPrices": {
+    "Centro-Sud": 14566,
+    "Sardegna": 15029,
+    "Sicilia": 15846,
+    "Sud": 12137
+  },
+  "contracts": [
+    {
+      "projectName": "ACL SPV 4",
+      "developer": "ACL SPV 4 SRL",
+      "matchPatterns": [
+        "acl spv 4",
+        "acl spv4",
+        "acl 4",
+        "melfi"
+      ],
+      "macseCapacityMW": 227.3,
+      "macseEnergyMWh": 1425,
+      "macseDuration": 6.3,
+      "macseContractPrice": 12137,
+      "macseDeliveryYear": 2028,
+      "macseContractDuration": 15,
+      "macseAuctionDate": "2025-09-30",
+      "zone": "Sud",
+      "isBrownfield": false,
+      "source": "https://download.terna.it/terna/Rendiconto_EsitiMacse2028_aggiornati_8de05c1e38635fd.pdf",
+      "sourceConfidence": "official"
+    },
+    {
+      "projectName": "ACL SPV7",
+      "developer": "ACL SPV7",
+      "matchPatterns": [
+        "acl spv 7",
+        "acl spv7",
+        "acl 7",
+        "cerignola",
+        "bw ess"
+      ],
+      "macseCapacityMW": 95.5,
+      "macseEnergyMWh": 706,
+      "macseDuration": 7.4,
+      "macseContractPrice": 12137,
+      "macseDeliveryYear": 2028,
+      "macseContractDuration": 15,
+      "macseAuctionDate": "2025-09-30",
+      "zone": "Sud",
+      "isBrownfield": false,
+      "source": "https://download.terna.it/terna/Rendiconto_EsitiMacse2028_aggiornati_8de05c1e38635fd.pdf",
+      "sourceConfidence": "official"
+    },
+    {
+      "projectName": "Enel MACSE Centro-Sud 595MWh",
+      "developer": "ENEL PRODUZIONE S.P.A.",
+      "matchPatterns": [
+        "civitavecchia"
+      ],
+      "macseCapacityMW": 89.9,
+      "macseEnergyMWh": 595,
+      "macseDuration": 6.6,
+      "macseContractPrice": 14566,
+      "macseDeliveryYear": 2028,
+      "macseContractDuration": 15,
+      "macseAuctionDate": "2025-09-30",
+      "zone": "Centro-Sud",
+      "isBrownfield": false,
+      "source": "https://download.terna.it/terna/Rendiconto_EsitiMacse2028_aggiornati_8de05c1e38635fd.pdf",
+      "sourceConfidence": "official"
+    },
+    {
+      "projectName": "Enel MACSE Centro-Sud 298MWh",
+      "developer": "ENEL PRODUZIONE S.P.A.",
+      "matchPatterns": [],
+      "macseCapacityMW": 44.9,
+      "macseEnergyMWh": 298,
+      "macseDuration": 6.6,
+      "macseContractPrice": 14566,
+      "macseDeliveryYear": 2028,
+      "macseContractDuration": 15,
+      "macseAuctionDate": "2025-09-30",
+      "zone": "Centro-Sud",
+      "isBrownfield": false,
+      "source": "https://download.terna.it/terna/Rendiconto_EsitiMacse2028_aggiornati_8de05c1e38635fd.pdf",
+      "sourceConfidence": "official"
+    },
+    {
+      "projectName": "Enel MACSE Sud 447MWh",
+      "developer": "ENEL PRODUZIONE S.P.A.",
+      "matchPatterns": [],
+      "macseCapacityMW": 70.8,
+      "macseEnergyMWh": 447,
+      "macseDuration": 6.3,
+      "macseContractPrice": 12137,
+      "macseDeliveryYear": 2028,
+      "macseContractDuration": 15,
+      "macseAuctionDate": "2025-09-30",
+      "zone": "Sud",
+      "isBrownfield": false,
+      "source": "https://download.terna.it/terna/Rendiconto_EsitiMacse2028_aggiornati_8de05c1e38635fd.pdf",
+      "sourceConfidence": "official"
+    },
+    {
+      "projectName": "Enel MACSE Sud 255MWh",
+      "developer": "ENEL PRODUZIONE S.P.A.",
+      "matchPatterns": [],
+      "macseCapacityMW": 37.5,
+      "macseEnergyMWh": 255,
+      "macseDuration": 6.8,
+      "macseContractPrice": 12137,
+      "macseDeliveryYear": 2028,
+      "macseContractDuration": 15,
+      "macseAuctionDate": "2025-09-30",
+      "zone": "Sud",
+      "isBrownfield": false,
+      "source": "https://download.terna.it/terna/Rendiconto_EsitiMacse2028_aggiornati_8de05c1e38635fd.pdf",
+      "sourceConfidence": "official"
+    },
+    {
+      "projectName": "Brindisi 3",
+      "developer": "ENEL PRODUZIONE S.P.A.",
+      "matchPatterns": [
+        "brindisi 3",
+        "brindisi sud",
+        "cerano",
+        "federico ii",
+        "brindisi bess"
+      ],
+      "macseCapacityMW": 574.4,
+      "macseEnergyMWh": 3636,
+      "macseDuration": 6.3,
+      "macseContractPrice": 12137,
+      "macseDeliveryYear": 2028,
+      "macseContractDuration": 15,
+      "macseAuctionDate": "2025-09-30",
+      "zone": "Sud",
+      "isBrownfield": false,
+      "source": "https://download.terna.it/terna/Rendiconto_EsitiMacse2028_aggiornati_8de05c1e38635fd.pdf",
+      "sourceConfidence": "official"
+    },
+    {
+      "projectName": "ENI PLENITUDE STORAGE",
+      "developer": "ENI PLENITUDE STORAGE",
+      "matchPatterns": [
+        "eni plenitude",
+        "eni storage",
+        "plenitude"
+      ],
+      "macseCapacityMW": 34.0,
+      "macseEnergyMWh": 205,
+      "macseDuration": 6.0,
+      "macseContractPrice": 15029,
+      "macseDeliveryYear": 2028,
+      "macseContractDuration": 15,
+      "macseAuctionDate": "2025-09-30",
+      "zone": "Sardegna",
+      "isBrownfield": false,
+      "source": "https://download.terna.it/terna/Rendiconto_EsitiMacse2028_aggiornati_8de05c1e38635fd.pdf",
+      "sourceConfidence": "official"
+    },
+    {
+      "projectName": "ENI PLENITUDE STORAGE",
+      "developer": "ENI PLENITUDE STORAGE",
+      "matchPatterns": [
+        "eni plenitude",
+        "eni storage",
+        "plenitude"
+      ],
+      "macseCapacityMW": 42.0,
+      "macseEnergyMWh": 250,
+      "macseDuration": 6.0,
+      "macseContractPrice": 15846,
+      "macseDeliveryYear": 2028,
+      "macseContractDuration": 15,
+      "macseAuctionDate": "2025-09-30",
+      "zone": "Sicilia",
+      "isBrownfield": false,
+      "source": "https://download.terna.it/terna/Rendiconto_EsitiMacse2028_aggiornati_8de05c1e38635fd.pdf",
+      "sourceConfidence": "official"
+    },
+    {
+      "projectName": "SCARA ENERGIA",
+      "developer": "SCARA ENERGIA SRL",
+      "matchPatterns": [
+        "scara",
+        "natpower",
+        "nat power"
+      ],
+      "macseCapacityMW": 35.4,
+      "macseEnergyMWh": 250,
+      "macseDuration": 7.1,
+      "macseContractPrice": 15846,
+      "macseDeliveryYear": 2028,
+      "macseContractDuration": 15,
+      "macseAuctionDate": "2025-09-30",
+      "zone": "Sicilia",
+      "isBrownfield": false,
+      "source": "https://download.terna.it/terna/Rendiconto_EsitiMacse2028_aggiornati_8de05c1e38635fd.pdf",
+      "sourceConfidence": "official"
+    },
+    {
+      "projectName": "SOLAR CHALLENGE 4",
+      "developer": "SOLAR CHALLENGE 4 S.R.L.",
+      "matchPatterns": [
+        "solar challenge",
+        "solarchallenge",
+        "ze energy",
+        "sessa aurunca"
+      ],
+      "macseCapacityMW": 98.5,
+      "macseEnergyMWh": 832,
+      "macseDuration": 8.4,
+      "macseContractPrice": 14566,
+      "macseDeliveryYear": 2028,
+      "macseContractDuration": 15,
+      "macseAuctionDate": "2025-09-30",
+      "zone": "Centro-Sud",
+      "isBrownfield": false,
+      "source": "https://download.terna.it/terna/Rendiconto_EsitiMacse2028_aggiornati_8de05c1e38635fd.pdf",
+      "sourceConfidence": "official"
+    },
+    {
+      "projectName": "V-RIDIUM",
+      "developer": "V-RIDIUM",
+      "matchPatterns": [
+        "v-ridium",
+        "vridium",
+        "greenvolt calabria",
+        "greenvolt power calabria",
+        "greenvolt"
+      ],
+      "macseCapacityMW": 70.9,
+      "macseEnergyMWh": 499,
+      "macseDuration": 7.0,
+      "macseContractPrice": 12137,
+      "macseDeliveryYear": 2028,
+      "macseContractDuration": 15,
+      "macseAuctionDate": "2025-09-30",
+      "zone": "Sud",
+      "isBrownfield": false,
+      "source": "https://download.terna.it/terna/Rendiconto_EsitiMacse2028_aggiornati_8de05c1e38635fd.pdf",
+      "sourceConfidence": "official"
+    },
+    {
+      "projectName": "W BISACCIA",
+      "developer": "W BISACCIA",
+      "matchPatterns": [
+        "w bisaccia",
+        "bisaccia",
+        "whysol"
+      ],
+      "macseCapacityMW": 38.1,
+      "macseEnergyMWh": 275,
+      "macseDuration": 7.2,
+      "macseContractPrice": 14566,
+      "macseDeliveryYear": 2028,
+      "macseContractDuration": 15,
+      "macseAuctionDate": "2025-09-30",
+      "zone": "Centro-Sud",
+      "isBrownfield": false,
+      "source": "https://download.terna.it/terna/Rendiconto_EsitiMacse2028_aggiornati_8de05c1e38635fd.pdf",
+      "sourceConfidence": "official"
+    },
+    {
+      "projectName": "W SELARGIUS",
+      "developer": "W SELARGIUS",
+      "matchPatterns": [
+        "w selargius",
+        "selargius",
+        "whysol"
+      ],
+      "macseCapacityMW": 40.6,
+      "macseEnergyMWh": 295,
+      "macseDuration": 7.3,
+      "macseContractPrice": 15029,
+      "macseDeliveryYear": 2028,
+      "macseContractDuration": 15,
+      "macseAuctionDate": "2025-09-30",
+      "zone": "Sardegna",
+      "isBrownfield": false,
+      "source": "https://download.terna.it/terna/Rendiconto_EsitiMacse2028_aggiornati_8de05c1e38635fd.pdf",
+      "sourceConfidence": "official"
+    }
+  ]
+}

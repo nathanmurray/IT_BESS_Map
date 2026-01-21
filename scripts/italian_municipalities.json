@@ -1,0 +1,1258 @@
+{
+  "avetrana": {
+    "lat": 40.3461,
+    "lng": 17.7264
+  },
+  "avetrana, ta": {
+    "lat": 40.3461,
+    "lng": 17.7264
+  },
+  "erchie": {
+    "lat": 40.4333,
+    "lng": 17.7333
+  },
+  "erchie, br": {
+    "lat": 40.4333,
+    "lng": 17.7333
+  },
+  "maddaloni": {
+    "lat": 41.0383,
+    "lng": 14.3817
+  },
+  "maddaloni, ce": {
+    "lat": 41.0383,
+    "lng": 14.3817
+  },
+  "ostiglia": {
+    "lat": 45.0697,
+    "lng": 11.1336
+  },
+  "ostiglia, mn": {
+    "lat": 45.0697,
+    "lng": 11.1336
+  },
+  "fauglia": {
+    "lat": 43.5667,
+    "lng": 10.5
+  },
+  "fauglia, pi": {
+    "lat": 43.5667,
+    "lng": 10.5
+  },
+  "melfi": {
+    "lat": 40.9942,
+    "lng": 15.6528
+  },
+  "melfi, pz": {
+    "lat": 40.9942,
+    "lng": 15.6528
+  },
+  "brindisi": {
+    "lat": 40.6326,
+    "lng": 17.9364
+  },
+  "brindisi, br": {
+    "lat": 40.6326,
+    "lng": 17.9364
+  },
+  "tuscania": {
+    "lat": 42.4167,
+    "lng": 11.8667
+  },
+  "tuscania, vt": {
+    "lat": 42.4167,
+    "lng": 11.8667
+  },
+  "latiano": {
+    "lat": 40.5483,
+    "lng": 17.7178
+  },
+  "latiano, br": {
+    "lat": 40.5483,
+    "lng": 17.7178
+  },
+  "mogorella": {
+    "lat": 39.8833,
+    "lng": 8.7833
+  },
+  "mogorella, or": {
+    "lat": 39.8833,
+    "lng": 8.7833
+  },
+  "andria": {
+    "lat": 41.2314,
+    "lng": 16.2972
+  },
+  "andria, bt": {
+    "lat": 41.2314,
+    "lng": 16.2972
+  },
+  "santeramo in colle": {
+    "lat": 40.7928,
+    "lng": 16.7553
+  },
+  "santeramo in colle, ba": {
+    "lat": 40.7928,
+    "lng": 16.7553
+  },
+  "benevento": {
+    "lat": 41.1297,
+    "lng": 14.7825
+  },
+  "benevento, bn": {
+    "lat": 41.1297,
+    "lng": 14.7825
+  },
+  "stornara": {
+    "lat": 41.2856,
+    "lng": 15.7575
+  },
+  "stornara, fg": {
+    "lat": 41.2856,
+    "lng": 15.7575
+  },
+  "candela": {
+    "lat": 41.1356,
+    "lng": 15.5186
+  },
+  "candela, fg": {
+    "lat": 41.1356,
+    "lng": 15.5186
+  },
+  "sessa aurunca": {
+    "lat": 41.2378,
+    "lng": 13.9342
+  },
+  "sessa aurunca, ce": {
+    "lat": 41.2378,
+    "lng": 13.9342
+  },
+  "foggia": {
+    "lat": 41.4618,
+    "lng": 15.5472
+  },
+  "foggia, fg": {
+    "lat": 41.4618,
+    "lng": 15.5472
+  },
+  "taranto": {
+    "lat": 40.4647,
+    "lng": 17.2461
+  },
+  "taranto, ta": {
+    "lat": 40.4647,
+    "lng": 17.2461
+  },
+  "bari": {
+    "lat": 41.1171,
+    "lng": 16.8719
+  },
+  "bari, ba": {
+    "lat": 41.1171,
+    "lng": 16.8719
+  },
+  "lecce": {
+    "lat": 40.3516,
+    "lng": 18.1718
+  },
+  "lecce, le": {
+    "lat": 40.3516,
+    "lng": 18.1718
+  },
+  "napoli": {
+    "lat": 40.8518,
+    "lng": 14.2681
+  },
+  "napoli, na": {
+    "lat": 40.8518,
+    "lng": 14.2681
+  },
+  "salerno": {
+    "lat": 40.6824,
+    "lng": 14.7681
+  },
+  "salerno, sa": {
+    "lat": 40.6824,
+    "lng": 14.7681
+  },
+  "caserta": {
+    "lat": 41.0742,
+    "lng": 14.3328
+  },
+  "caserta, ce": {
+    "lat": 41.0742,
+    "lng": 14.3328
+  },
+  "potenza": {
+    "lat": 40.6404,
+    "lng": 15.8056
+  },
+  "potenza, pz": {
+    "lat": 40.6404,
+    "lng": 15.8056
+  },
+  "matera": {
+    "lat": 40.6664,
+    "lng": 16.6043
+  },
+  "matera, mt": {
+    "lat": 40.6664,
+    "lng": 16.6043
+  },
+  "cosenza": {
+    "lat": 39.3,
+    "lng": 16.25
+  },
+  "cosenza, cs": {
+    "lat": 39.3,
+    "lng": 16.25
+  },
+  "catanzaro": {
+    "lat": 38.9097,
+    "lng": 16.5875
+  },
+  "catanzaro, cz": {
+    "lat": 38.9097,
+    "lng": 16.5875
+  },
+  "reggio calabria": {
+    "lat": 38.1147,
+    "lng": 15.6494
+  },
+  "reggio calabria, rc": {
+    "lat": 38.1147,
+    "lng": 15.6494
+  },
+  "palermo": {
+    "lat": 38.1157,
+    "lng": 13.3615
+  },
+  "palermo, pa": {
+    "lat": 38.1157,
+    "lng": 13.3615
+  },
+  "catania": {
+    "lat": 37.5079,
+    "lng": 15.083
+  },
+  "catania, ct": {
+    "lat": 37.5079,
+    "lng": 15.083
+  },
+  "messina": {
+    "lat": 38.1938,
+    "lng": 15.554
+  },
+  "messina, me": {
+    "lat": 38.1938,
+    "lng": 15.554
+  },
+  "siracusa": {
+    "lat": 37.0755,
+    "lng": 15.2866
+  },
+  "siracusa, sr": {
+    "lat": 37.0755,
+    "lng": 15.2866
+  },
+  "ragusa": {
+    "lat": 36.9269,
+    "lng": 14.7254
+  },
+  "ragusa, rg": {
+    "lat": 36.9269,
+    "lng": 14.7254
+  },
+  "trapani": {
+    "lat": 38.0176,
+    "lng": 12.5369
+  },
+  "trapani, tp": {
+    "lat": 38.0176,
+    "lng": 12.5369
+  },
+  "agrigento": {
+    "lat": 37.3111,
+    "lng": 13.5765
+  },
+  "agrigento, ag": {
+    "lat": 37.3111,
+    "lng": 13.5765
+  },
+  "caltanissetta": {
+    "lat": 37.4901,
+    "lng": 14.0629
+  },
+  "caltanissetta, cl": {
+    "lat": 37.4901,
+    "lng": 14.0629
+  },
+  "enna": {
+    "lat": 37.5675,
+    "lng": 14.2795
+  },
+  "enna, en": {
+    "lat": 37.5675,
+    "lng": 14.2795
+  },
+  "cagliari": {
+    "lat": 39.2238,
+    "lng": 9.1217
+  },
+  "cagliari, ca": {
+    "lat": 39.2238,
+    "lng": 9.1217
+  },
+  "sassari": {
+    "lat": 40.7268,
+    "lng": 8.5598
+  },
+  "sassari, ss": {
+    "lat": 40.7268,
+    "lng": 8.5598
+  },
+  "nuoro": {
+    "lat": 40.321,
+    "lng": 9.3313
+  },
+  "nuoro, nu": {
+    "lat": 40.321,
+    "lng": 9.3313
+  },
+  "oristano": {
+    "lat": 39.9036,
+    "lng": 8.5929
+  },
+  "oristano, or": {
+    "lat": 39.9036,
+    "lng": 8.5929
+  },
+  "roma": {
+    "lat": 41.9028,
+    "lng": 12.4964
+  },
+  "roma, rm": {
+    "lat": 41.9028,
+    "lng": 12.4964
+  },
+  "viterbo": {
+    "lat": 42.4206,
+    "lng": 12.1086
+  },
+  "viterbo, vt": {
+    "lat": 42.4206,
+    "lng": 12.1086
+  },
+  "rieti": {
+    "lat": 42.4037,
+    "lng": 12.8583
+  },
+  "rieti, ri": {
+    "lat": 42.4037,
+    "lng": 12.8583
+  },
+  "latina": {
+    "lat": 41.4676,
+    "lng": 12.9036
+  },
+  "latina, lt": {
+    "lat": 41.4676,
+    "lng": 12.9036
+  },
+  "frosinone": {
+    "lat": 41.64,
+    "lng": 13.3417
+  },
+  "frosinone, fr": {
+    "lat": 41.64,
+    "lng": 13.3417
+  },
+  "milano": {
+    "lat": 45.4642,
+    "lng": 9.19
+  },
+  "milano, mi": {
+    "lat": 45.4642,
+    "lng": 9.19
+  },
+  "mantova": {
+    "lat": 45.1564,
+    "lng": 10.7914
+  },
+  "mantova, mn": {
+    "lat": 45.1564,
+    "lng": 10.7914
+  },
+  "pisa": {
+    "lat": 43.7228,
+    "lng": 10.4017
+  },
+  "pisa, pi": {
+    "lat": 43.7228,
+    "lng": 10.4017
+  },
+  "firenze": {
+    "lat": 43.7696,
+    "lng": 11.2558
+  },
+  "firenze, fi": {
+    "lat": 43.7696,
+    "lng": 11.2558
+  },
+  "livorno": {
+    "lat": 43.5485,
+    "lng": 10.3106
+  },
+  "livorno, li": {
+    "lat": 43.5485,
+    "lng": 10.3106
+  },
+  "altamura": {
+    "lat": 40.8269,
+    "lng": 16.5517
+  },
+  "altamura, ba": {
+    "lat": 40.8269,
+    "lng": 16.5517
+  },
+  "priolo gargallo": {
+    "lat": 37.1589,
+    "lng": 15.1917
+  },
+  "priolo gargallo, sr": {
+    "lat": 37.1589,
+    "lng": 15.1917
+  },
+  "porto torres": {
+    "lat": 40.8378,
+    "lng": 8.4017
+  },
+  "porto torres, ss": {
+    "lat": 40.8378,
+    "lng": 8.4017
+  },
+  "trino vercellese": {
+    "lat": 45.1944,
+    "lng": 8.2889
+  },
+  "trino vercellese, vc": {
+    "lat": 45.1944,
+    "lng": 8.2889
+  },
+  "trino": {
+    "lat": 45.1944,
+    "lng": 8.2889
+  },
+  "codrongianos": {
+    "lat": 40.6539,
+    "lng": 8.6833
+  },
+  "codrongianos, ss": {
+    "lat": 40.6539,
+    "lng": 8.6833
+  },
+  "ciminna": {
+    "lat": 37.9,
+    "lng": 13.5667
+  },
+  "ciminna, pa": {
+    "lat": 37.9,
+    "lng": 13.5667
+  },
+  "caltagirone": {
+    "lat": 37.2333,
+    "lng": 14.5167
+  },
+  "caltagirone, ct": {
+    "lat": 37.2333,
+    "lng": 14.5167
+  },
+  "tagliata": {
+    "lat": 41.4618,
+    "lng": 15.5472
+  },
+  "cerignola": {
+    "lat": 41.2639,
+    "lng": 15.9036
+  },
+  "cerignola, fg": {
+    "lat": 41.2639,
+    "lng": 15.9036
+  },
+  "manfredonia": {
+    "lat": 41.6267,
+    "lng": 15.9156
+  },
+  "manfredonia, fg": {
+    "lat": 41.6267,
+    "lng": 15.9156
+  },
+  "lucera": {
+    "lat": 41.5067,
+    "lng": 15.3356
+  },
+  "lucera, fg": {
+    "lat": 41.5067,
+    "lng": 15.3356
+  },
+  "san severo": {
+    "lat": 41.6858,
+    "lng": 15.3817
+  },
+  "san severo, fg": {
+    "lat": 41.6858,
+    "lng": 15.3817
+  },
+  "monopoli": {
+    "lat": 40.9511,
+    "lng": 17.2956
+  },
+  "monopoli, ba": {
+    "lat": 40.9511,
+    "lng": 17.2956
+  },
+  "molfetta": {
+    "lat": 41.2006,
+    "lng": 16.5997
+  },
+  "molfetta, ba": {
+    "lat": 41.2006,
+    "lng": 16.5997
+  },
+  "barletta": {
+    "lat": 41.3167,
+    "lng": 16.2833
+  },
+  "barletta, bt": {
+    "lat": 41.3167,
+    "lng": 16.2833
+  },
+  "trani": {
+    "lat": 41.2775,
+    "lng": 16.4161
+  },
+  "trani, bt": {
+    "lat": 41.2775,
+    "lng": 16.4161
+  },
+  "gela": {
+    "lat": 37.0675,
+    "lng": 14.25
+  },
+  "gela, cl": {
+    "lat": 37.0675,
+    "lng": 14.25
+  },
+  "modica": {
+    "lat": 36.8583,
+    "lng": 14.7628
+  },
+  "modica, rg": {
+    "lat": 36.8583,
+    "lng": 14.7628
+  },
+  "vittoria": {
+    "lat": 36.9514,
+    "lng": 14.5322
+  },
+  "vittoria, rg": {
+    "lat": 36.9514,
+    "lng": 14.5322
+  },
+  "marsala": {
+    "lat": 37.7983,
+    "lng": 12.4367
+  },
+  "marsala, tp": {
+    "lat": 37.7983,
+    "lng": 12.4367
+  },
+  "termini imerese": {
+    "lat": 37.9872,
+    "lng": 13.6958
+  },
+  "termini imerese, pa": {
+    "lat": 37.9872,
+    "lng": 13.6958
+  },
+  "augusta": {
+    "lat": 37.2306,
+    "lng": 15.2197
+  },
+  "augusta, sr": {
+    "lat": 37.2306,
+    "lng": 15.2197
+  },
+  "belpasso": {
+    "lat": 37.5886,
+    "lng": 14.9783
+  },
+  "belpasso, ct": {
+    "lat": 37.5886,
+    "lng": 14.9783
+  },
+  "chiaramonte gulfi": {
+    "lat": 37.0308,
+    "lng": 14.7025
+  },
+  "chiaramonte gulfi, rg": {
+    "lat": 37.0308,
+    "lng": 14.7025
+  },
+  "partanna": {
+    "lat": 37.7286,
+    "lng": 12.89
+  },
+  "partanna, tp": {
+    "lat": 37.7286,
+    "lng": 12.89
+  },
+  "motta sant'anastasia": {
+    "lat": 37.5122,
+    "lng": 14.9686
+  },
+  "motta sant'anastasia, ct": {
+    "lat": 37.5122,
+    "lng": 14.9686
+  },
+  "paterno": {
+    "lat": 37.5667,
+    "lng": 14.9
+  },
+  "paternò": {
+    "lat": 37.5667,
+    "lng": 14.9
+  },
+  "paternò, ct": {
+    "lat": 37.5667,
+    "lng": 14.9
+  },
+  "paterno, ct": {
+    "lat": 37.5667,
+    "lng": 14.9
+  },
+  "castronovo di sicilia": {
+    "lat": 37.6778,
+    "lng": 13.6056
+  },
+  "castronovo di sicilia, pa": {
+    "lat": 37.6778,
+    "lng": 13.6056
+  },
+  "acate": {
+    "lat": 37.0256,
+    "lng": 14.4939
+  },
+  "acate, rg": {
+    "lat": 37.0256,
+    "lng": 14.4939
+  },
+  "favara": {
+    "lat": 37.3167,
+    "lng": 13.65
+  },
+  "favara, ag": {
+    "lat": 37.3167,
+    "lng": 13.65
+  },
+  "ramacca": {
+    "lat": 37.3833,
+    "lng": 14.6917
+  },
+  "ramacca, ct": {
+    "lat": 37.3833,
+    "lng": 14.6917
+  },
+  "gibellina": {
+    "lat": 37.8167,
+    "lng": 12.8667
+  },
+  "gibellina, tp": {
+    "lat": 37.8167,
+    "lng": 12.8667
+  },
+  "villafrati": {
+    "lat": 37.9083,
+    "lng": 13.4917
+  },
+  "villafrati, pa": {
+    "lat": 37.9083,
+    "lng": 13.4917
+  },
+  "carlentini": {
+    "lat": 37.2786,
+    "lng": 15.0158
+  },
+  "carlentini, sr": {
+    "lat": 37.2786,
+    "lng": 15.0158
+  },
+  "butera": {
+    "lat": 37.1917,
+    "lng": 14.1833
+  },
+  "butera, cl": {
+    "lat": 37.1917,
+    "lng": 14.1833
+  },
+  "melilli": {
+    "lat": 37.1772,
+    "lng": 15.1267
+  },
+  "melilli, sr": {
+    "lat": 37.1772,
+    "lng": 15.1267
+  },
+  "san sostene": {
+    "lat": 38.6378282,
+    "lng": 16.4871289
+  },
+  "ceprano": {
+    "lat": 41.545579,
+    "lng": 13.5155537
+  },
+  "riardo": {
+    "lat": 41.262717,
+    "lng": 14.151923
+  },
+  "cancello ed arnone": {
+    "lat": 41.074112,
+    "lng": 14.027423
+  },
+  "olbia": {
+    "lat": 40.9231,
+    "lng": 9.4969
+  },
+  "olbia, ss": {
+    "lat": 40.9231,
+    "lng": 9.4969
+  },
+  "alghero": {
+    "lat": 40.5583,
+    "lng": 8.3194
+  },
+  "alghero, ss": {
+    "lat": 40.5583,
+    "lng": 8.3194
+  },
+  "fiume santo": {
+    "lat": 40.8461,
+    "lng": 8.3068
+  },
+  "fiume santo, ss": {
+    "lat": 40.8461,
+    "lng": 8.3068
+  },
+  "carbonia": {
+    "lat": 39.1647,
+    "lng": 8.5228
+  },
+  "carbonia, su": {
+    "lat": 39.1647,
+    "lng": 8.5228
+  },
+  "iglesias": {
+    "lat": 39.3114,
+    "lng": 8.5353
+  },
+  "iglesias, su": {
+    "lat": 39.3114,
+    "lng": 8.5353
+  },
+  "sulcis": {
+    "lat": 39.1,
+    "lng": 8.5
+  },
+  "portoscuso": {
+    "lat": 39.2086,
+    "lng": 8.3819
+  },
+  "portoscuso, su": {
+    "lat": 39.2086,
+    "lng": 8.3819
+  },
+  "villacidro": {
+    "lat": 39.4569,
+    "lng": 8.7442
+  },
+  "villacidro, su": {
+    "lat": 39.4569,
+    "lng": 8.7442
+  },
+  "guspini": {
+    "lat": 39.5342,
+    "lng": 8.6306
+  },
+  "guspini, su": {
+    "lat": 39.5342,
+    "lng": 8.6306
+  },
+  "sanluri": {
+    "lat": 39.5619,
+    "lng": 8.9008
+  },
+  "sanluri, su": {
+    "lat": 39.5619,
+    "lng": 8.9008
+  },
+  "uta": {
+    "lat": 39.2883,
+    "lng": 8.9575
+  },
+  "uta, ca": {
+    "lat": 39.2883,
+    "lng": 8.9575
+  },
+  "decimomannu": {
+    "lat": 39.3103,
+    "lng": 8.9692
+  },
+  "decimomannu, ca": {
+    "lat": 39.3103,
+    "lng": 8.9692
+  },
+  "fiumesanto": {
+    "lat": 40.8461,
+    "lng": 8.3068
+  },
+  "ozieri": {
+    "lat": 40.5833,
+    "lng": 9.0
+  },
+  "ozieri, ss": {
+    "lat": 40.5833,
+    "lng": 9.0
+  },
+  "macomer": {
+    "lat": 40.2625,
+    "lng": 8.7764
+  },
+  "macomer, nu": {
+    "lat": 40.2625,
+    "lng": 8.7764
+  },
+  "ottana": {
+    "lat": 40.2319,
+    "lng": 9.0356
+  },
+  "ottana, nu": {
+    "lat": 40.2319,
+    "lng": 9.0356
+  },
+  "siliqua": {
+    "lat": 39.2822,
+    "lng": 8.7661
+  },
+  "siliqua, su": {
+    "lat": 39.2822,
+    "lng": 8.7661
+  },
+  "civitavecchia": {
+    "lat": 42.0933,
+    "lng": 11.7967
+  },
+  "civitavecchia, rm": {
+    "lat": 42.0933,
+    "lng": 11.7967
+  },
+  "fiumicino": {
+    "lat": 41.7666,
+    "lng": 12.2333
+  },
+  "fiumicino, rm": {
+    "lat": 41.7666,
+    "lng": 12.2333
+  },
+  "montalto di castro": {
+    "lat": 42.35,
+    "lng": 11.6167
+  },
+  "montalto di castro, vt": {
+    "lat": 42.35,
+    "lng": 11.6167
+  },
+  "tarquinia": {
+    "lat": 42.25,
+    "lng": 11.75
+  },
+  "tarquinia, vt": {
+    "lat": 42.25,
+    "lng": 11.75
+  },
+  "torrevaldaliga": {
+    "lat": 42.0833,
+    "lng": 11.7833
+  },
+  "torrevaldaliga nord": {
+    "lat": 42.0833,
+    "lng": 11.7833
+  },
+  "aprilia": {
+    "lat": 41.5939,
+    "lng": 12.6514
+  },
+  "aprilia, lt": {
+    "lat": 41.5939,
+    "lng": 12.6514
+  },
+  "ceprano, fr": {
+    "lat": 41.5442,
+    "lng": 13.5158
+  },
+  "san vittore del lazio": {
+    "lat": 41.4667,
+    "lng": 13.9333
+  },
+  "san vittore del lazio, fr": {
+    "lat": 41.4667,
+    "lng": 13.9333
+  },
+  "la spezia": {
+    "lat": 44.1024,
+    "lng": 9.8241
+  },
+  "la spezia, sp": {
+    "lat": 44.1024,
+    "lng": 9.8241
+  },
+  "spezia": {
+    "lat": 44.1024,
+    "lng": 9.8241
+  },
+  "lerici": {
+    "lat": 44.0744,
+    "lng": 9.9125
+  },
+  "lerici, sp": {
+    "lat": 44.0744,
+    "lng": 9.9125
+  },
+  "arcola": {
+    "lat": 44.1133,
+    "lng": 9.9028
+  },
+  "arcola, sp": {
+    "lat": 44.1133,
+    "lng": 9.9028
+  },
+  "sarzana": {
+    "lat": 44.1139,
+    "lng": 9.9583
+  },
+  "sarzana, sp": {
+    "lat": 44.1139,
+    "lng": 9.9583
+  },
+  "savona": {
+    "lat": 44.3092,
+    "lng": 8.4772
+  },
+  "savona, sv": {
+    "lat": 44.3092,
+    "lng": 8.4772
+  },
+  "vado ligure": {
+    "lat": 44.2667,
+    "lng": 8.4333
+  },
+  "vado ligure, sv": {
+    "lat": 44.2667,
+    "lng": 8.4333
+  },
+  "vado": {
+    "lat": 44.2667,
+    "lng": 8.4333
+  },
+  "quiliano": {
+    "lat": 44.2931,
+    "lng": 8.4089
+  },
+  "quiliano, sv": {
+    "lat": 44.2931,
+    "lng": 8.4089
+  },
+  "albenga": {
+    "lat": 44.05,
+    "lng": 8.2167
+  },
+  "albenga, sv": {
+    "lat": 44.05,
+    "lng": 8.2167
+  },
+  "genova": {
+    "lat": 44.4056,
+    "lng": 8.9463
+  },
+  "genova, ge": {
+    "lat": 44.4056,
+    "lng": 8.9463
+  },
+  "sestri levante": {
+    "lat": 44.2733,
+    "lng": 9.3944
+  },
+  "sestri levante, ge": {
+    "lat": 44.2733,
+    "lng": 9.3944
+  },
+  "imperia": {
+    "lat": 43.8833,
+    "lng": 8.0333
+  },
+  "imperia, im": {
+    "lat": 43.8833,
+    "lng": 8.0333
+  },
+  "sanremo": {
+    "lat": 43.8167,
+    "lng": 7.7833
+  },
+  "sanremo, im": {
+    "lat": 43.8167,
+    "lng": 7.7833
+  },
+  "tavazzano con villavesco": {
+    "lat": 45.3167,
+    "lng": 9.4667
+  },
+  "tavazzano con villavesco, lo": {
+    "lat": 45.3167,
+    "lng": 9.4667
+  },
+  "tavazzano": {
+    "lat": 45.3167,
+    "lng": 9.4667
+  },
+  "montanaso lombardo": {
+    "lat": 45.3333,
+    "lng": 9.45
+  },
+  "montanaso lombardo, lo": {
+    "lat": 45.3333,
+    "lng": 9.45
+  },
+  "lodi": {
+    "lat": 45.3167,
+    "lng": 9.5
+  },
+  "lodi, lo": {
+    "lat": 45.3167,
+    "lng": 9.5
+  },
+  "turbigo": {
+    "lat": 45.5333,
+    "lng": 8.7333
+  },
+  "turbigo, mi": {
+    "lat": 45.5333,
+    "lng": 8.7333
+  },
+  "settimo milanese": {
+    "lat": 45.4833,
+    "lng": 9.05
+  },
+  "settimo milanese, mi": {
+    "lat": 45.4833,
+    "lng": 9.05
+  },
+  "sermide e felonica": {
+    "lat": 45.0,
+    "lng": 11.3
+  },
+  "sermide e felonica, mn": {
+    "lat": 45.0,
+    "lng": 11.3
+  },
+  "sermide": {
+    "lat": 45.0,
+    "lng": 11.3
+  },
+  "san giorgio bigarello": {
+    "lat": 45.15,
+    "lng": 10.9167
+  },
+  "san giorgio bigarello, mn": {
+    "lat": 45.15,
+    "lng": 10.9167
+  },
+  "pavia": {
+    "lat": 45.1833,
+    "lng": 9.15
+  },
+  "pavia, pv": {
+    "lat": 45.1833,
+    "lng": 9.15
+  },
+  "pieve albignola": {
+    "lat": 45.0833,
+    "lng": 8.9833
+  },
+  "pieve albignola, pv": {
+    "lat": 45.0833,
+    "lng": 8.9833
+  },
+  "chignolo po": {
+    "lat": 45.15,
+    "lng": 9.5
+  },
+  "chignolo po, pv": {
+    "lat": 45.15,
+    "lng": 9.5
+  },
+  "voghera": {
+    "lat": 44.9933,
+    "lng": 9.01
+  },
+  "voghera, pv": {
+    "lat": 44.9933,
+    "lng": 9.01
+  },
+  "brescia": {
+    "lat": 45.5416,
+    "lng": 10.2118
+  },
+  "brescia, bs": {
+    "lat": 45.5416,
+    "lng": 10.2118
+  },
+  "cremona": {
+    "lat": 45.1333,
+    "lng": 10.0333
+  },
+  "cremona, cr": {
+    "lat": 45.1333,
+    "lng": 10.0333
+  },
+  "sesto ed uniti": {
+    "lat": 45.0833,
+    "lng": 9.95
+  },
+  "sesto ed uniti, cr": {
+    "lat": 45.0833,
+    "lng": 9.95
+  },
+  "cerano": {
+    "lat": 40.4433,
+    "lng": 18.0039
+  },
+  "cerano, br": {
+    "lat": 40.4433,
+    "lng": 18.0039
+  },
+  "tuturano": {
+    "lat": 40.5378,
+    "lng": 17.9389
+  },
+  "tuturano, br": {
+    "lat": 40.5378,
+    "lng": 17.9389
+  },
+  "mesagne": {
+    "lat": 40.5589,
+    "lng": 17.8006
+  },
+  "mesagne, br": {
+    "lat": 40.5589,
+    "lng": 17.8006
+  },
+  "san pietro vernotico": {
+    "lat": 40.4856,
+    "lng": 17.995
+  },
+  "san pietro vernotico, br": {
+    "lat": 40.4856,
+    "lng": 17.995
+  },
+  "torchiarolo": {
+    "lat": 40.4783,
+    "lng": 18.0522
+  },
+  "torchiarolo, br": {
+    "lat": 40.4783,
+    "lng": 18.0522
+  },
+  "gravina in puglia": {
+    "lat": 40.8183,
+    "lng": 16.4181
+  },
+  "gravina in puglia, ba": {
+    "lat": 40.8183,
+    "lng": 16.4181
+  },
+  "bitonto": {
+    "lat": 41.1092,
+    "lng": 16.6908
+  },
+  "bitonto, ba": {
+    "lat": 41.1092,
+    "lng": 16.6908
+  },
+  "nardo": {
+    "lat": 40.1783,
+    "lng": 18.0339
+  },
+  "nardò": {
+    "lat": 40.1783,
+    "lng": 18.0339
+  },
+  "nardo, le": {
+    "lat": 40.1783,
+    "lng": 18.0339
+  },
+  "nardò, le": {
+    "lat": 40.1783,
+    "lng": 18.0339
+  },
+  "galatina": {
+    "lat": 40.175,
+    "lng": 18.17
+  },
+  "galatina, le": {
+    "lat": 40.175,
+    "lng": 18.17
+  },
+  "copertino": {
+    "lat": 40.27,
+    "lng": 18.05
+  },
+  "copertino, le": {
+    "lat": 40.27,
+    "lng": 18.05
+  },
+  "massafra": {
+    "lat": 40.5881,
+    "lng": 17.1133
+  },
+  "massafra, ta": {
+    "lat": 40.5881,
+    "lng": 17.1133
+  },
+  "grottaglie": {
+    "lat": 40.5361,
+    "lng": 17.4369
+  },
+  "grottaglie, ta": {
+    "lat": 40.5361,
+    "lng": 17.4369
+  },
+  "manduria": {
+    "lat": 40.3978,
+    "lng": 17.6367
+  },
+  "manduria, ta": {
+    "lat": 40.3978,
+    "lng": 17.6367
+  },
+  "fusina": {
+    "lat": 45.4190765,
+    "lng": 12.257771
+  },
+  "bertonico": {
+    "lat": 45.23307,
+    "lng": 9.668062
+  },
+  "bisaccia": {
+    "lat": 41.012121,
+    "lng": 15.374753
+  }
+}

@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Italy BESS Market Tracker</title>
+
+    <!-- Leaflet CSS -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+
+    <!-- Main Stylesheet -->
+    <link rel="stylesheet" href="styles/main.css" />
+</head>
+<body>
+    <header>
+        <h1>Italy BESS Market Tracker</h1>
+        <div class="subtitle">Utility-scale battery storage (50MW+) for investment analysis | TERNA zones & market data</div>
+    </header>
+
+    <div class="controls">
+        <div class="search-container">
+            <input
+                type="text"
+                id="search-input"
+                placeholder="Search BESS assets or substations (e.g., Melfi, Tuscania)..."
+                autocomplete="off"
+            >
+            <div id="suggestions"></div>
+        </div>
+
+        <div class="filter-group">
+            <button class="filter-btn" data-filter="all">All</button>
+            <button class="filter-btn active" data-filter="380kV">380kV</button>
+            <button class="filter-btn" data-filter="220kV">220kV</button>
+            <button class="filter-btn" data-filter="150kV">150kV</button>
+            <button class="filter-btn" data-filter="132kV">132kV</button>
+        </div>
+
+        <button id="compare-btn" class="filter-btn" style="display: none;" onclick="openComparisonWindow()">
+            Compare (<span id="compare-count">0</span>)
+        </button>
+
+        <button id="export-csv-btn" class="filter-btn" onclick="exportBessCSV()">
+            Export CSV
+        </button>
+
+        <div class="options-dropdown">
+            <button class="options-toggle" onclick="toggleOptions(event)">
+                Options
+            </button>
+            <div class="options-panel" id="options-panel">
+                <div class="option-group">
+                    <h5>Layers</h5>
+                    <label><input type="checkbox" id="toggle-substations"> Substations</label>
+                    <label title="220kV+ lines from OpenStreetMap (© OSM contributors)"><input type="checkbox" id="toggle-lines"> Transmission Lines</label>
+                    <label><input type="checkbox" id="toggle-zones"> Market Zones</label>
+                    <label><input type="checkbox" id="toggle-bess" checked> BESS Assets</label>
+                    <label><input type="checkbox" id="toggle-planned"> Planned Infrastructure</label>
+                </div>
+                <div class="option-group">
+                    <h5>BESS Status</h5>
+                    <div class="bess-filter-buttons bess-filters">
+                        <button class="filter-btn bess-filter" data-bess-filter="all">All</button>
+                        <button class="filter-btn bess-filter active" data-bess-filter="operational">Operational</button>
+                        <button class="filter-btn bess-filter active" data-bess-filter="construction">Construction</button>
+                        <button class="filter-btn bess-filter active" data-bess-filter="approved">Approved</button>
+                        <button class="filter-btn bess-filter" data-bess-filter="grid_requested">Grid Requested</button>
+                    </div>
+                </div>
+                <div class="option-group">
+                    <h5>Capacity Range</h5>
+                    <div class="capacity-filter">
+                        <button class="filter-btn cap-filter active" data-cap-filter="all">All</button>
+                        <button class="filter-btn cap-filter" data-cap-filter="50-100">50-100MW</button>
+                        <button class="filter-btn cap-filter" data-cap-filter="100-200">100-200MW</button>
+                        <button class="filter-btn cap-filter" data-cap-filter="200+">200MW+</button>
+                    </div>
+                </div>
+                <div class="option-group">
+                    <h5>Contracts</h5>
+                    <label><input type="checkbox" id="toggle-macse-only"> MACSE Contracted Only</label>
+                    <label><input type="checkbox" id="toggle-cm-only"> Capacity Market Only</label>
+                    <label><input type="checkbox" id="toggle-toll-only"> Toll Contracted Only</label>
+                    <label><input type="checkbox" id="toggle-brownfield-only"> Brownfield Sites Only</label>
+                </div>
+                <div class="option-group">
+                    <h5>Investment View</h5>
+                    <label><input type="checkbox" id="toggle-revenue"> Show Revenue Estimates</label>
+                    <label><input type="checkbox" id="toggle-grid-proximity"> Highlight Grid Proximity</label>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div style="position: relative; flex: 1;">
+        <div id="map"></div>
+
+        <div class="zone-info" id="zone-info" style="display: none;">
+            <h4>TERNA Market Zone</h4>
+            <div class="zone-name">Hover over a zone</div>
+            <div class="zone-price"></div>
+        </div>
+
+        <div class="market-stats" id="market-stats">
+            <h4>Market Overview</h4>
+            <div class="stat-row">
+                <span>Total Pipeline:</span>
+                <span class="stat-value" id="stat-total-capacity">0 MW</span>
+            </div>
+            <div class="stat-row">
+                <span>Operational:</span>
+                <span class="stat-value" id="stat-operational">0 MW</span>
+            </div>
+            <div class="stat-row">
+                <span>MACSE Contracted:</span>
+                <span class="stat-value" id="stat-macse">0 MW</span>
+            </div>
+            <div class="stat-row">
+                <span>CM Contracted:</span>
+                <span class="stat-value" id="stat-cm">0 MW</span>
+            </div>
+        </div>
+
+        <div class="legend">
+            <div class="legend-section">
+                <h4>Substations</h4>
+                <div class="legend-items">
+                    <div class="legend-item"><div class="legend-color" style="background: #dc3545;"></div><span>380kV</span></div>
+                    <div class="legend-item"><div class="legend-color" style="background: #fd7e14;"></div><span>220kV</span></div>
+                    <div class="legend-item"><div class="legend-color" style="background: #ffc107;"></div><span>150kV</span></div>
+                    <div class="legend-item"><div class="legend-color" style="background: #28a745;"></div><span>132kV</span></div>
+                </div>
+            </div>
+            <div class="legend-section" title="Data: © OpenStreetMap contributors (ODbL)">
+                <h4>Lines</h4>
+                <div class="legend-items">
+                    <div class="legend-item"><div style="width: 18px; height: 3px; background: #dc3545; border-radius: 2px;"></div><span>380kV</span></div>
+                    <div class="legend-item"><div style="width: 18px; height: 3px; background: #fd7e14; border-radius: 2px;"></div><span>220kV</span></div>
+                </div>
+            </div>
+            <div class="legend-section">
+                <h4>BESS</h4>
+                <div class="legend-items">
+                    <div class="legend-item"><div style="width: 10px; height: 10px; background: #00bcd4; transform: rotate(45deg); border: 1px solid #333;"></div><span style="margin-left: 2px;">Operational</span></div>
+                    <div class="legend-item"><div style="width: 10px; height: 10px; background: #ff9800; transform: rotate(45deg); border: 1px solid #333;"></div><span style="margin-left: 2px;">Construction</span></div>
+                    <div class="legend-item"><div style="width: 10px; height: 10px; background: #4caf50; transform: rotate(45deg); border: 1px solid #333;"></div><span style="margin-left: 2px;">Approved</span></div>
+                    <div class="legend-item"><div style="width: 10px; height: 10px; background: #9e9e9e; transform: rotate(45deg); border: 1px solid #333;"></div><span style="margin-left: 2px;">Permitting</span></div>
+                </div>
+            </div>
+            <div class="legend-section">
+                <h4>Contracts</h4>
+                <div class="legend-items">
+                    <div class="legend-item"><span class="contract-badge macse">MACSE</span><span>15-yr storage</span></div>
+                    <div class="legend-item"><span class="contract-badge cm">CM</span><span>Capacity Market</span></div>
+                    <div class="legend-item"><span class="contract-badge toll">TOLL</span><span>Private toll</span></div>
+                </div>
+            </div>
+            <div class="legend-section" id="legend-planned" style="display: none;">
+                <h4>Planned</h4>
+                <div class="legend-items">
+                    <div class="legend-item"><div class="legend-planned"></div><span>Substation</span></div>
+                    <div class="legend-item"><div class="legend-planned-line"></div><span>Line</span></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Leaflet JS -->
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+
+    <!-- Application Modules -->
+    <!-- Foundation -->
+    <script src="js/config.js"></script>
+    <script src="js/state.js"></script>
+
+    <!-- Utilities -->
+    <script src="js/utils.js"></script>
+    <script src="js/icons.js"></script>
+    <script src="js/economics.js"></script>
+
+    <!-- Core -->
+    <script src="js/filters.js"></script>
+    <script src="js/map-init.js"></script>
+
+    <!-- Map Layers -->
+    <script src="js/map-substations.js"></script>
+    <script src="js/map-bess.js"></script>
+    <script src="js/map-lines.js"></script>
+    <script src="js/map-zones.js"></script>
+    <script src="js/map-planned.js"></script>
+
+    <!-- Features -->
+    <script src="js/search.js"></script>
+    <script src="js/comparison.js"></script>
+    <script src="js/export.js"></script>
+
+    <!-- Integration -->
+    <script src="js/ui-controls.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>

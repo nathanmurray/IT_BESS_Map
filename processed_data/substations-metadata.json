@@ -1,0 +1,9 @@
+{
+  "source": "OpenStreetMap",
+  "sourceUrl": "https://www.openstreetmap.org",
+  "license": "Open Database License (ODbL)",
+  "attribution": "© OpenStreetMap contributors",
+  "lastUpdated": "2026-01-21T07:35:14.843486",
+  "minVoltageKv": 132,
+  "totalCount": 4312
+}

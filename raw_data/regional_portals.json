@@ -1,0 +1,353 @@
+{
+  "lastUpdated": "2026-01-21",
+  "description": "Italian regional VIA/SCIA portal configuration for BESS detection",
+  "notes": "SCIA permits bypass national MASE VIA for brownfield BESS projects. Regional portals are the only detection method for these fast-track permits.",
+  "portals": {
+    "lazio": {
+      "name": "Lazio",
+      "ternaZone": "Centro-Sud",
+      "priority": "covered",
+      "brownfield_sites": ["Civitavecchia (Torrevaldaliga)"],
+      "expected_bess_mw": 400,
+      "via_portal": {
+        "url": "See fetch_lazio_authorizations.py",
+        "type": "dedicated_scraper",
+        "status": "implemented",
+        "notes": "Data-driven scraper tracking Civitavecchia brownfield and other Lazio projects"
+      },
+      "scia_portal": {
+        "url": null,
+        "type": "dedicated_scraper",
+        "status": "implemented"
+      }
+    },
+    "liguria": {
+      "name": "Liguria",
+      "ternaZone": "Nord",
+      "priority": "covered",
+      "brownfield_sites": ["La Spezia", "Vado Ligure"],
+      "expected_bess_mw": 470,
+      "via_portal": {
+        "url": "See fetch_liguria_authorizations.py",
+        "type": "dedicated_scraper",
+        "status": "implemented",
+        "notes": "Data-driven scraper tracking La Spezia brownfield (Vado Ligure has no BESS announced)"
+      },
+      "scia_portal": {
+        "url": null,
+        "type": "dedicated_scraper",
+        "status": "implemented"
+      }
+    },
+    "veneto": {
+      "name": "Veneto",
+      "ternaZone": "Nord",
+      "priority": "high",
+      "brownfield_sites": ["Fusina (Porto Marghera)"],
+      "expected_bess_mw": 250,
+      "via_portal": {
+        "url": "https://www.regione.veneto.it/web/ambiente-e-territorio",
+        "search_url": "https://www.regione.veneto.it/web/ambiente-e-territorio/via-vas",
+        "type": "web",
+        "status": "to_implement"
+      },
+      "scia_portal": {
+        "url": null,
+        "type": "web",
+        "status": "unknown"
+      }
+    },
+    "lombardia": {
+      "name": "Lombardia",
+      "ternaZone": "Nord",
+      "priority": "covered",
+      "brownfield_sites": ["Tavazzano", "Turbigo", "Sermide", "Ostiglia"],
+      "expected_bess_mw": 780,
+      "via_portal": {
+        "url": "See fetch_lombardia_authorizations.py",
+        "type": "dedicated_scraper",
+        "status": "implemented",
+        "notes": "Data-driven scraper tracking Tavazzano (31 MW CM), Ostiglia (249 MW MASE), Zelestra (500 MW)"
+      },
+      "scia_portal": {
+        "url": null,
+        "type": "dedicated_scraper",
+        "status": "implemented"
+      }
+    },
+    "puglia": {
+      "name": "Puglia",
+      "ternaZone": "Sud",
+      "priority": "high",
+      "brownfield_sites": ["Brindisi Sud (extensions)"],
+      "expected_bess_mw": 200,
+      "via_portal": {
+        "url": "https://va.regione.puglia.it/",
+        "search_url": "https://va.regione.puglia.it/web/guest/ricerca",
+        "type": "web",
+        "status": "to_implement",
+        "notes": "Dedicated VIA/VAS portal with search"
+      },
+      "scia_portal": {
+        "url": null,
+        "type": "web",
+        "status": "unknown"
+      }
+    },
+    "friuli_venezia_giulia": {
+      "name": "Friuli-Venezia Giulia",
+      "ternaZone": "Nord",
+      "priority": "high",
+      "brownfield_sites": ["Monfalcone"],
+      "expected_bess_mw": 100,
+      "via_portal": {
+        "url": "https://www.regione.fvg.it/rafvg/cms/RAFVG/ambiente-territorio/",
+        "type": "web",
+        "status": "to_implement"
+      },
+      "scia_portal": {
+        "url": null,
+        "type": "web",
+        "status": "unknown"
+      }
+    },
+    "emilia_romagna": {
+      "name": "Emilia-Romagna",
+      "ternaZone": "Nord",
+      "priority": "medium",
+      "brownfield_sites": ["La Casella", "Ferrara"],
+      "expected_bess_mw": 150,
+      "via_portal": {
+        "url": "https://ambiente.regione.emilia-romagna.it/",
+        "search_url": "https://ambiente.regione.emilia-romagna.it/it/valutazioni-ambientali",
+        "type": "web",
+        "status": "to_implement"
+      },
+      "scia_portal": {
+        "url": null,
+        "type": "web",
+        "status": "unknown"
+      }
+    },
+    "toscana": {
+      "name": "Toscana",
+      "ternaZone": "Centro-Nord",
+      "priority": "medium",
+      "brownfield_sites": ["Santa Barbara", "Piombino"],
+      "expected_bess_mw": 200,
+      "via_portal": {
+        "url": "https://www.regione.toscana.it/-/valutazione-di-impatto-ambientale-via-",
+        "type": "web",
+        "status": "to_implement"
+      },
+      "scia_portal": {
+        "url": null,
+        "type": "web",
+        "status": "unknown"
+      }
+    },
+    "piemonte": {
+      "name": "Piemonte",
+      "ternaZone": "Nord",
+      "priority": "medium",
+      "brownfield_sites": [],
+      "via_portal": {
+        "url": "https://www.regione.piemonte.it/web/temi/ambiente-territorio",
+        "type": "web",
+        "status": "to_implement"
+      },
+      "scia_portal": {
+        "url": null,
+        "type": "web",
+        "status": "unknown"
+      }
+    },
+    "campania": {
+      "name": "Campania",
+      "ternaZone": "Sud",
+      "priority": "medium",
+      "brownfield_sites": ["Presenzano", "Sparanise"],
+      "expected_bess_mw": 200,
+      "via_portal": {
+        "url": "https://sira.arpacampania.it/",
+        "type": "web",
+        "status": "to_implement"
+      },
+      "scia_portal": {
+        "url": null,
+        "type": "web",
+        "status": "unknown"
+      }
+    },
+    "calabria": {
+      "name": "Calabria",
+      "ternaZone": "Sud",
+      "priority": "low",
+      "brownfield_sites": ["Rossano"],
+      "via_portal": {
+        "url": "https://www.regione.calabria.it/website/organizzazione/dipartimento6/",
+        "type": "web",
+        "status": "to_implement"
+      },
+      "scia_portal": {
+        "url": null,
+        "type": "web",
+        "status": "unknown"
+      }
+    },
+    "umbria": {
+      "name": "Umbria",
+      "ternaZone": "Centro-Nord",
+      "priority": "low",
+      "brownfield_sites": [],
+      "via_portal": {
+        "url": "https://www.regione.umbria.it/ambiente",
+        "type": "web",
+        "status": "to_implement"
+      },
+      "scia_portal": {
+        "url": null,
+        "type": "web",
+        "status": "unknown"
+      }
+    },
+    "marche": {
+      "name": "Marche",
+      "ternaZone": "Centro-Nord",
+      "priority": "low",
+      "brownfield_sites": [],
+      "via_portal": {
+        "url": "https://www.regione.marche.it/Regione-Utile/Ambiente",
+        "type": "web",
+        "status": "to_implement"
+      },
+      "scia_portal": {
+        "url": null,
+        "type": "web",
+        "status": "unknown"
+      }
+    },
+    "abruzzo": {
+      "name": "Abruzzo",
+      "ternaZone": "Centro-Sud",
+      "priority": "low",
+      "brownfield_sites": [],
+      "via_portal": {
+        "url": "https://www.regione.abruzzo.it/content/ambiente",
+        "type": "web",
+        "status": "to_implement"
+      },
+      "scia_portal": {
+        "url": null,
+        "type": "web",
+        "status": "unknown"
+      }
+    },
+    "molise": {
+      "name": "Molise",
+      "ternaZone": "Centro-Sud",
+      "priority": "low",
+      "brownfield_sites": [],
+      "via_portal": {
+        "url": "https://www.regione.molise.it/",
+        "type": "web",
+        "status": "to_implement"
+      },
+      "scia_portal": {
+        "url": null,
+        "type": "web",
+        "status": "unknown"
+      }
+    },
+    "basilicata": {
+      "name": "Basilicata",
+      "ternaZone": "Sud",
+      "priority": "low",
+      "brownfield_sites": [],
+      "via_portal": {
+        "url": "https://www.regione.basilicata.it/",
+        "type": "web",
+        "status": "to_implement"
+      },
+      "scia_portal": {
+        "url": null,
+        "type": "web",
+        "status": "unknown"
+      }
+    },
+    "valle_daosta": {
+      "name": "Valle d'Aosta",
+      "ternaZone": "Nord",
+      "priority": "low",
+      "brownfield_sites": [],
+      "via_portal": {
+        "url": "https://www.regione.vda.it/",
+        "type": "web",
+        "status": "to_implement"
+      },
+      "scia_portal": {
+        "url": null,
+        "type": "web",
+        "status": "unknown"
+      }
+    },
+    "trentino_alto_adige": {
+      "name": "Trentino-Alto Adige",
+      "ternaZone": "Nord",
+      "priority": "low",
+      "brownfield_sites": [],
+      "via_portal": {
+        "url": "https://www.regione.taa.it/",
+        "type": "web",
+        "status": "to_implement",
+        "notes": "Autonomous region - separate Trento/Bolzano portals"
+      },
+      "scia_portal": {
+        "url": null,
+        "type": "web",
+        "status": "unknown"
+      }
+    },
+    "sicilia": {
+      "name": "Sicilia",
+      "ternaZone": "Sicilia",
+      "priority": "covered",
+      "brownfield_sites": ["Priolo Gargallo"],
+      "via_portal": {
+        "url": "See fetch_sicily_authorizations.py",
+        "type": "dedicated_scraper",
+        "status": "implemented"
+      },
+      "scia_portal": {
+        "url": null,
+        "type": "dedicated_scraper",
+        "status": "implemented"
+      }
+    },
+    "sardegna": {
+      "name": "Sardegna",
+      "ternaZone": "Sardegna",
+      "priority": "covered",
+      "brownfield_sites": ["Fiume Santo", "Sulcis", "Ottana"],
+      "via_portal": {
+        "url": "See fetch_sardegna_authorizations.py",
+        "type": "dedicated_scraper",
+        "status": "implemented"
+      },
+      "scia_portal": {
+        "url": null,
+        "type": "dedicated_scraper",
+        "status": "implemented"
+      }
+    }
+  },
+  "summary": {
+    "total_regions": 20,
+    "implemented": 5,
+    "to_implement": 15,
+    "high_priority_remaining": 3,
+    "expected_brownfield_capacity_mw": 2270,
+    "implemented_regions": ["Sicilia", "Sardegna", "Lazio", "Liguria", "Lombardia"],
+    "notes": "High priority remaining: Veneto (Fusina), Puglia (Brindisi), Friuli-VG (Monfalcone)"
+  }
+}

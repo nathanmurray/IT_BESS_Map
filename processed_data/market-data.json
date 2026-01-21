@@ -1,0 +1,104 @@
+{
+  "zonePrices": {
+    "Nord": 85.5,
+    "Centro-Nord": 87.2,
+    "Centro-Sud": 89.5,
+    "Sud": 92.3,
+    "Sicilia": 98.7,
+    "Sardegna": 95.4
+  },
+  "zoneDetails": {
+    "Nord": {
+      "dayAhead": {
+        "avg": 85.5,
+        "peak": 125.0,
+        "offpeak": 62.3,
+        "spread": 62.7
+      },
+      "lastUpdated": "2026-01-20T12:00:00Z"
+    },
+    "Centro-Nord": {
+      "dayAhead": {
+        "avg": 87.2,
+        "peak": 128.5,
+        "offpeak": 63.8,
+        "spread": 64.7
+      },
+      "lastUpdated": "2026-01-20T12:00:00Z"
+    },
+    "Centro-Sud": {
+      "dayAhead": {
+        "avg": 89.5,
+        "peak": 132.0,
+        "offpeak": 65.2,
+        "spread": 66.8
+      },
+      "lastUpdated": "2026-01-20T12:00:00Z"
+    },
+    "Sud": {
+      "dayAhead": {
+        "avg": 92.3,
+        "peak": 138.5,
+        "offpeak": 67.4,
+        "spread": 71.1
+      },
+      "lastUpdated": "2026-01-20T12:00:00Z"
+    },
+    "Sicilia": {
+      "dayAhead": {
+        "avg": 98.7,
+        "peak": 155.0,
+        "offpeak": 72.5,
+        "spread": 82.5
+      },
+      "lastUpdated": "2026-01-20T12:00:00Z"
+    },
+    "Sardegna": {
+      "dayAhead": {
+        "avg": 95.4,
+        "peak": 148.0,
+        "offpeak": 70.2,
+        "spread": 77.8
+      },
+      "lastUpdated": "2026-01-20T12:00:00Z"
+    }
+  },
+  "capacityMarket": {
+    "auctionYear": 2024,
+    "deliveryYear": 2026,
+    "clearingPrice": 47000,
+    "totalAwarded": 43200,
+    "newCapacity": 8500,
+    "existingCapacity": 34700,
+    "lastUpdated": "2026-01-20T12:00:00Z"
+  },
+  "macse": {
+    "auctionDate": "2025-09-15",
+    "totalAwardedMWh": 10000,
+    "avgPrice": 13000,
+    "contractDuration": 15,
+    "obligationsDeadline": "2027-09-15",
+    "lastUpdated": "2026-01-20T12:00:00Z"
+  },
+  "msd": {
+    "avgBidPrice": 45.0,
+    "avgOfferPrice": 180.0,
+    "avgSpread": 135.0,
+    "frequencyResponse": {
+      "primaryReserve": 15000,
+      "secondaryReserve": 25000,
+      "tertiaryReserve": 12000
+    },
+    "totalMsdVolume": 45000,
+    "lastUpdated": "2026-01-20T12:00:00Z"
+  },
+  "investmentMetrics": {
+    "cmBaseRevenue": 47000,
+    "macseBaseRevenue": 13000,
+    "msdUpsideEstimate": 15000,
+    "arbitrageUpsideEstimate": 8000,
+    "typicalProjectIRR": "8-12%",
+    "typicalEquityIRR": "12-18%"
+  },
+  "lastUpdated": "2026-01-20T12:00:00Z"
+}

@@ -1,0 +1,96 @@
+{
+  "lastUpdated": "2026-01-20",
+  "description": "Italian BESS toll/offtake agreements. Toll contracts provide fixed revenue per MW capacity regardless of dispatch.",
+  "sources": [
+    "https://aersoleir.com/aer-soleir-announces-landmark-fixed-toll-bess-agreement-with-ego-energy/",
+    "https://www.ess-news.com/2025/09/10/zelestra-bkw-sign-tolling-agreement-for-2-gwh-italian-battery/"
+  ],
+  "notes": [
+    "Toll agreements typically cover 70-90% of MACSE-equivalent revenue",
+    "Major counterparties: Shell/EGO Energy, BKW, Statkraft, Axpo, Engie, RWE",
+    "Toll deals are announced via press releases - monitor developer websites",
+    "Italian utilities (Enel, Edison, A2A) may have internal arrangements",
+    "Typical toll structure: fixed annual payment per MW for battery dispatch rights"
+  ],
+  "counterparties": [
+    {
+      "name": "EGO Energy (Shell)",
+      "country": "Netherlands/UK",
+      "notes": "Shell subsidiary active in European energy trading. First Italian BESS toll with Rondissone."
+    },
+    {
+      "name": "BKW",
+      "country": "Switzerland",
+      "notes": "Swiss utility with energy trading operations. Signed Zelestra 2 GWh deal."
+    },
+    {
+      "name": "Statkraft",
+      "country": "Norway",
+      "notes": "State-owned Norwegian utility, major European renewable energy trader."
+    },
+    {
+      "name": "Axpo",
+      "country": "Switzerland",
+      "notes": "Swiss energy company with significant trading and flexibility operations."
+    },
+    {
+      "name": "Engie",
+      "country": "France",
+      "notes": "French multinational utility, active in Italian flexibility market."
+    },
+    {
+      "name": "RWE",
+      "country": "Germany",
+      "notes": "German utility with trading/flexibility arm, active BESS developer in Italy."
+    },
+    {
+      "name": "Enel",
+      "country": "Italy",
+      "notes": "Italian utility, may have internal tolling for subsidiary BESS projects."
+    },
+    {
+      "name": "Edison",
+      "country": "Italy",
+      "notes": "EDF subsidiary in Italy, active in flexibility and trading."
+    }
+  ],
+  "contracts": [
+    {
+      "projectName": "Rondissone BESS",
+      "matchPatterns": ["rondissone", "rondisonne", "aer soleir", "aer soléir"],
+      "tollCapacityMW": 250,
+      "tollCounterparty": "EGO Energy (Shell)",
+      "tollDurationYears": 7,
+      "tollStructure": "Fixed annual toll per MW",
+      "tollStartDate": "2027-Q4",
+      "announcementDate": "2025-09",
+      "source": "https://aersoleir.com/aer-soleir-announces-landmark-fixed-toll-bess-agreement-with-ego-energy/",
+      "notes": "First fixed toll BESS agreement in Italy. 7-year contract with Shell's EGO Energy trading arm. Revenue backstop for 250 MW / 1 GWh project."
+    },
+    {
+      "projectName": "Zelestra Northern Italy BESS",
+      "matchPatterns": ["zelestra", "zelestra nord", "zelestra northern"],
+      "tollCapacityMW": 500,
+      "tollCounterparty": "BKW",
+      "tollDurationYears": null,
+      "tollStructure": "Long-term financial tolling agreement",
+      "tollStartDate": "2028",
+      "announcementDate": "2025-09",
+      "source": "https://www.ess-news.com/2025/09/10/zelestra-bkw-sign-tolling-agreement-for-2-gwh-italian-battery/",
+      "notes": "Up to 2 GWh (500 MW / 4h) storage. First long-term financial toll agreement for BESS in Italy per press release. Construction expected 2027."
+    }
+  ],
+  "searchKeywords": [
+    "tolling agreement Italy battery BESS storage",
+    "fixed toll storage Italy",
+    "energy merchant agreement Italian storage",
+    "offtake agreement BESS Italy",
+    "battery storage PPA Italy"
+  ],
+  "newsSourcesToMonitor": [
+    "https://www.ess-news.com/tags/italy/",
+    "https://www.energy-storage.news/regions/europe/italy/",
+    "https://www.pv-magazine.it/category/storage/",
+    "https://www.rechargenews.com/"
+  ]
+}

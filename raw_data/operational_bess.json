@@ -1,0 +1,85 @@
+{
+  "lastUpdated": "2026-01-20",
+  "description": "News-confirmed operational BESS assets in Italy. These are tracked separately from MASE authorizations because many were built using brownfield permits at existing sites.",
+  "assets": [
+    {
+      "name": "La Casella BESS",
+      "capacity": 70,
+      "duration": 4.86,
+      "energyMWh": 340,
+      "location": "Castel San Giovanni, Piacenza",
+      "municipality": "Castel San Giovanni",
+      "province": "Piacenza",
+      "region": "Emilia-Romagna",
+      "developer": "Enel Green Power",
+      "operationalDate": "2023",
+      "source": "https://www.energy-storage.news/ingeteam-supplying-70mw-340mwh-bess-in-italy/",
+      "sourceDate": "2023-09",
+      "notes": "Italy's first utility-scale BESS at decommissioned La Casella gas plant. Ingeteam power converters.",
+      "matchPatterns": [
+        "la casella",
+        "casella bess",
+        "casella storage"
+      ]
+    },
+    {
+      "name": "Piacenza Standalone BESS",
+      "capacity": 200,
+      "duration": 4.025,
+      "energyMWh": 805,
+      "location": "Piacenza",
+      "municipality": "Piacenza",
+      "province": "Piacenza",
+      "region": "Emilia-Romagna",
+      "developer": "Unknown",
+      "operationalDate": "2024-H1",
+      "source": "https://www.ess-news.com/2024/09/05/italy-added-25-more-energy-storage-systems-in-q2/",
+      "sourceDate": "2024-09",
+      "notes": "Largest standalone BESS commissioned in Italy as of H1 2024. Part of Italy's Q2 2024 storage expansion.",
+      "matchPatterns": [
+        "piacenza standalone",
+        "piacenza 200 mw"
+      ]
+    },
+    {
+      "name": "Pian di Giorgio BESS",
+      "capacity": 39.5,
+      "duration": 2,
+      "energyMWh": 79,
+      "location": "Tuscania, Viterbo",
+      "municipality": "Tuscania",
+      "province": "Viterbo",
+      "region": "Lazio",
+      "developer": "Enel Green Power",
+      "operationalDate": "2025-03",
+      "source": "https://energystoragepro.com/2025/04/03/enel-brings-55-mw-pian-di-giorgio-solar-plant-and-39-5-mw-bess-online-in-viterbo-italy/",
+      "sourceDate": "2025-04",
+      "notes": "Co-located with 55 MW solar plant. Part of Enel's 3Sun PV integration strategy.",
+      "matchPatterns": [
+        "pian di giorgio",
+        "giorgio bess",
+        "tuscania bess"
+      ]
+    },
+    {
+      "name": "PIONEER BESS",
+      "capacity": 10,
+      "duration": 2,
+      "energyMWh": 20,
+      "location": "Fiumicino, Roma",
+      "municipality": "Fiumicino",
+      "province": "Roma",
+      "region": "Lazio",
+      "developer": "Enel X",
+      "operationalDate": "2024-Q4",
+      "source": "https://corporate.enelx.com/en/stories/2024/06/pioneer-second-life-battery-energy-storage-system-aeroporti-di-roma",
+      "sourceDate": "2024-06",
+      "notes": "EU-funded second-life battery project at Fiumicino Airport. Uses repurposed EV batteries from Nissan and Renault.",
+      "matchPatterns": [
+        "pioneer",
+        "fiumicino bess",
+        "aeroporti di roma"
+      ]
+    }
+  ]
+}
